@@ -2,37 +2,37 @@
   "sections": {
     "history": {
       "status": "live",
-      "year": 1237,
-      "text": "Frederick II, Holy Roman Emperor, defeats the Lombard League in the battle of Cortenuova.",
-      "title": "Frederick II, Holy Roman Emperor",
-      "description": "Holy Roman Emperor from 1220 to 1250",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Frederick_II%2C_Holy_Roman_Emperor"
+      "year": 1470,
+      "text": "Champa–Đại Việt War: Emperor Lê Thánh Tông of Đại Việt formally launches his attack against Champa.",
+      "title": "Champa–Đại Việt War (1471)",
+      "description": "Invasion of the Kingdom of Champa",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Champa%E2%80%93%C4%90%E1%BA%A1i_Vi%E1%BB%87t_War_(1471)"
     },
     "birthday": {
       "status": "live",
-      "name": "Pierre Dupuy (scholar)",
-      "birthYear": 1582,
-      "knownFor": "French scholar (1582–1651)",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Pierre_Dupuy_(scholar)"
+      "name": "Victor Cousin",
+      "birthYear": 1792,
+      "knownFor": "French philosopher (1792–1867)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Victor_Cousin"
     },
     "photo": {
       "status": "live",
-      "title": "File:Liquid Crystal Phase Transition.jpg",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Liquid_Crystal_Phase_Transition.jpg/960px-Liquid_Crystal_Phase_Transition.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "caption": "Magnified 100 times, a drop of liquid crystal was dispensed onto a glass plate and a cover slip placed on top. The liquid crystal spreads out into a uniform film under the weight of the cover slip. The image was captured using a microscope configured for crossed polarised light. The colours come about because liquid crystal is birefringent - it changes the polarisation state of the plane-polarised light passing through it. Now, the sort of labyrinthine pattern is caused by a phase transition. The liquid crystal sample is placed on a heat stage and at a particular temperature called the phase transition temperature, the liquid crystal changes from an opaque state to a transparent state, this is the transition front. The image width is about 2mm.",
-      "creator": "KarlGaff",
+      "title": "File:Lower Manhattan from Jersey City November 2014 panorama 3.jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Lower_Manhattan_from_Jersey_City_November_2014_panorama_3.jpg/960px-Lower_Manhattan_from_Jersey_City_November_2014_panorama_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Four-segment panorama of Lower Manhattan, New York City, as viewed from Exchange Place, Jersey City, New Jersey",
+      "creator": "King of Hearts",
       "credit": "Own work",
-      "license": "CC BY 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liquid_Crystal_Phase_Transition.jpg"
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lower_Manhattan_from_Jersey_City_November_2014_panorama_3.jpg"
     },
     "culture": {
       "status": "live",
-      "year": 1968,
-      "text": "Penny Ann Early becomes the first woman to play in a major professional men's basketball league, for the Kentucky Colonels in an ABA game against the Los Angeles Stars.",
-      "title": "Penny Ann Early",
-      "description": "American athlete (1943–2023)",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Penny_Ann_Early"
+      "year": 1925,
+      "text": "The Grand Ole Opry begins broadcasting in Nashville, Tennessee, as the WSM Barn Dance.",
+      "title": "Grand Ole Opry",
+      "description": "Radio and television broadcast from Nashville, Tennessee",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Ole_Opry"
     }
   }
 }
