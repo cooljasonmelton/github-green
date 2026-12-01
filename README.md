@@ -13,42 +13,42 @@ See [automation and content-health notes](#automation-and-content-health-notes) 
 
 <!-- DAILY_CONTENT_START -->
 
-## Today — 2026-11-30
+## Today — 2026-12-01
 
 ### Photo
-![Breil-Brigels. Lag da Breil. Reservoir with low water level.](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Breil-Brigels._%28actm%29_02.jpg/960px-Breil-Brigels._%28actm%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+![Königssee, Germany](https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Lago_del_Rey%2C_Alemania%2C_2019-05-17%2C_DD_53-57_PAN.jpg/960px-Lago_del_Rey%2C_Alemania%2C_2019-05-17%2C_DD_53-57_PAN.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-*Breil-Brigels. Lag da Breil. Reservoir with low water level.* — Agnes Monkelbaan. [Source](https://commons.wikimedia.org/wiki/File:Breil-Brigels._(actm)_02.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+*Königssee, Germany* — Diego Delso. [Source](https://commons.wikimedia.org/wiki/File:Lago_del_Rey,_Alemania,_2019-05-17,_DD_53-57_PAN.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
 
 ### Word
-**meticulous** — *adjective*
+**resilient** — *adjective*
 
-Showing great attention to detail.
+Able to recover quickly from difficulty or change.
 
-The meticulous inventory made the handoff straightforward.
+The resilient process continued after one input failed.
 
 ### Quote
-> Not all those who wander are lost.
+> There is no charm equal to tenderness of heart.
 
-— J. R. R. Tolkien, *The Fellowship of the Ring*
+— Jane Austen, *Emma*
 
 ### On This Day
-The first-ever international football match takes place at Hamilton Crescent, Glasgow, between Scotland and England.
+Iceland becomes a sovereign state, yet remains a part of the Danish kingdom.
 
-[Source](https://en.wikipedia.org/wiki/1872_Scotland_v_England_football_match)
+[Source](https://en.wikipedia.org/wiki/Kingdom_of_Iceland)
 
 ### Born Today
-**Frank Ifield** (1937) — Australian singer and guitarist (1937–2024)
+**Madeleine of Valois (1443–1495)** (1443) — Regent of Navarre from 1479 to 1494
 
-[Source](https://en.wikipedia.org/wiki/Frank_Ifield)
+[Source](https://en.wikipedia.org/wiki/Madeleine_of_Valois_(1443%E2%80%931495))
 
 ### Pop Culture
-A McDonnell Douglas MD-82, operating as Lion Air Flight 538, overran the runway at Adisoemarmo Airport and crashed, killing 25 people.
+The National Hockey League's first United States–based franchise, the Boston Bruins, plays their first game in league play at home, at the still-extant Boston Arena indoor hockey facility.
 
-[Source](https://en.wikipedia.org/wiki/McDonnell_Douglas_MD-80)
+[Source](https://en.wikipedia.org/wiki/National_Hockey_League)
 
 ### Miscellaneous
-**technology:** The first computer bug was a moth found in a relay of the Harvard Mark II.
+**art:** The Louvre began as a medieval fortress before becoming a museum.
 
 <!-- DAILY_CONTENT_END -->
 
