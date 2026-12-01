@@ -13,46 +13,42 @@ See [automation and content-health notes](#automation-and-content-health-notes) 
 
 <!-- DAILY_CONTENT_START -->
 
-## Today — 2026-11-29
+## Today — 2026-11-30
 
 ### Photo
-![Black poplar (Populus nigra) glows as light of the setting sun floods the Daya Chiker polje (depression in limestone strata). Sheep are following their shepherd home.  Bab Boudir, Taza Province, Fez-Meknes, Morocco](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Poplar_Sunset_Douar_Chiker_Morocco_Nov25_A7CR_09360.jpg/960px-Poplar_Sunset_Douar_Chiker_Morocco_Nov25_A7CR_09360.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+![Breil-Brigels. Lag da Breil. Reservoir with low water level.](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Breil-Brigels._%28actm%29_02.jpg/960px-Breil-Brigels._%28actm%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-*Black poplar (Populus nigra) glows as light of the setting sun floods the Daya Chiker polje (depression in limestone strata). Sheep are following their shepherd home.  Bab Boudir, Taza Province, Fez-Meknes, Morocco* — This Photo was taken by Timothy A. Gonsalves.  Feel free to use my photos, but please mention me as the author.  I would much appreciate if you send me an email tagooty@yahoo.com or write on my talk page, for my information.  Please contact me before commercial use.
-
-
-
-Please do not upload an edited image here without consulting me.  I would like to make corrections only at my own source to ensure that the changes improve the image and are preserved.Otherwise you may upload an edited image with a new name. Please use one of the templates derivative or extract.. [Source](https://commons.wikimedia.org/wiki/File:Poplar_Sunset_Douar_Chiker_Morocco_Nov25_A7CR_09360.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+*Breil-Brigels. Lag da Breil. Reservoir with low water level.* — Agnes Monkelbaan. [Source](https://commons.wikimedia.org/wiki/File:Breil-Brigels._(actm)_02.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
 
 ### Word
-**serendipity** — *noun*
+**meticulous** — *adjective*
 
-The occurrence of a fortunate discovery by chance.
+Showing great attention to detail.
 
-Finding the note in the old book was pure serendipity.
+The meticulous inventory made the handoff straightforward.
 
 ### Quote
-> Hope is the thing with feathers.
+> Not all those who wander are lost.
 
-— Emily Dickinson, *"Hope" is the thing with feathers*
+— J. R. R. Tolkien, *The Fellowship of the Ring*
 
 ### On This Day
-FC Barcelona is founded by Catalan, Spanish and Englishmen.  It later develops into one of Spanish and world football's most iconic and strongest teams.
+The first-ever international football match takes place at Hamilton Crescent, Glasgow, between Scotland and England.
 
-[Source](https://en.wikipedia.org/wiki/FC_Barcelona)
+[Source](https://en.wikipedia.org/wiki/1872_Scotland_v_England_football_match)
 
 ### Born Today
-**Henry T. Yang** (1940) — Chinese-American mechanical engineer (born 1940)
+**Frank Ifield** (1937) — Australian singer and guitarist (1937–2024)
 
-[Source](https://en.wikipedia.org/wiki/Henry_T._Yang)
+[Source](https://en.wikipedia.org/wiki/Frank_Ifield)
 
 ### Pop Culture
-Michael Jackson releases Thriller, the best-selling music album of all time.
+A McDonnell Douglas MD-82, operating as Lion Air Flight 538, overran the runway at Adisoemarmo Airport and crashed, killing 25 people.
 
-[Source](https://en.wikipedia.org/wiki/Michael_Jackson)
+[Source](https://en.wikipedia.org/wiki/McDonnell_Douglas_MD-80)
 
 ### Miscellaneous
-**geography:** Africa is the only continent that extends into all four hemispheres.
+**technology:** The first computer bug was a moth found in a relay of the Harvard Mark II.
 
 <!-- DAILY_CONTENT_END -->
 
