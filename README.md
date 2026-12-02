@@ -56,12 +56,11 @@ Super Mario Bros. was released in Japan for the Nintendo Entertainment System in
 
 ### Daily automation
 
-The workflow aims to run at 7:17 AM in `America/Chicago` but GitHub can delay or skip scheduled runs, so that time is not guaranteed. It can also be run
+The workflow aims to run at 7:17 AM, 10:17 AM, and 3:17 PM in `America/Chicago`. Each run attempts a commit, even if an earlier run succeeded. GitHub can delay or skip scheduled runs, so those times are not guaranteed. It can also be run
 manually from the Actions tab.  It needs repository variables `COMMIT_NAME` and
 `COMMIT_EMAIL`; the email must be associated with the owner's GitHub account.
 
-If a scheduled run has not recorded that Chicago date, two later attempts run.
-Once the date is recorded, later attempts exit without another commit.
+The three attempts leave time before midnight UTC, which matters for the contribution graph. A long delay can still move a commit to the next UTC day.
 
 The workflow retries a rejected push once after rebasing. It cannot guarantee a
 contribution during a GitHub outage, missing write permission, bad repository

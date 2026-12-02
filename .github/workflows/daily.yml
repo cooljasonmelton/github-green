@@ -6,7 +6,7 @@ on:
       timezone: 'America/Chicago'
     - cron: '17 10 * * *'
       timezone: 'America/Chicago'
-    - cron: '17 13 * * *'
+    - cron: '17 15 * * *'
       timezone: 'America/Chicago'
   workflow_dispatch:
     inputs:
@@ -55,42 +55,25 @@ jobs:
           case "${{ github.event.schedule }}" in
             '17 7 * * *') ATTEMPT='attempt 1' ;;
             '17 10 * * *') ATTEMPT='attempt 2' ;;
-            '17 13 * * *') ATTEMPT='attempt 3' ;;
+            '17 15 * * *') ATTEMPT='attempt 3' ;;
             *) ATTEMPT='manual' ;;
           esac
           echo "value=$ATTEMPT" >> "$GITHUB_OUTPUT"
 
-      - name: Check whether a scheduled retry is needed
-        id: daily-run
-        env:
-          DATE: ${{ steps.daily-date.outputs.value }}
-        shell: bash
-        run: |
-          if [ "${{ github.event_name }}" != 'schedule' ]; then
-            echo 'needed=true' >> "$GITHUB_OUTPUT"
-            exit 0
-          fi
-          if node --input-type=module -e "import { readFile } from 'node:fs/promises'; const [date] = process.argv.slice(1); try { const status = JSON.parse(await readFile('data/last-run.json', 'utf8')); process.exit(status?.date === date ? 0 : 1); } catch { process.exit(1); }" "$DATE"; then
-            echo 'needed=false' >> "$GITHUB_OUTPUT"
-          else
-            echo 'needed=true' >> "$GITHUB_OUTPUT"
-          fi
-
       - name: Generate daily content
         id: generate
-        if: steps.daily-run.outputs.needed == 'true'
         continue-on-error: true
         run: npm run generate -- "${{ steps.daily-date.outputs.value }}"
 
       - name: Record an emergency heartbeat
-        if: steps.daily-run.outputs.needed == 'true' && steps.generate.outcome == 'failure'
+        if: steps.generate.outcome == 'failure'
         continue-on-error: true
         run: |
           echo 'Normal generation failed; recording an emergency heartbeat.'
           npm run generate:emergency -- "${{ steps.daily-date.outputs.value }}"
 
       - name: Alert on persistent provider outages
-        if: always() && steps.daily-run.outputs.needed == 'true'
+        if: always()
         continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
@@ -113,7 +96,6 @@ jobs:
           done < <(node scripts/provider-health-alerts.js)
 
       - name: Configure commit identity
-        if: steps.daily-run.outputs.needed == 'true'
         env:
           COMMIT_NAME: ${{ vars.COMMIT_NAME }}
           COMMIT_EMAIL: ${{ vars.COMMIT_EMAIL }}
@@ -127,7 +109,6 @@ jobs:
           git config user.email "$COMMIT_EMAIL"
 
       - name: Commit the daily update
-        if: steps.daily-run.outputs.needed == 'true'
         env:
           DATE: ${{ steps.daily-date.outputs.value }}
           ATTEMPT: ${{ steps.daily-attempt.outputs.value }}
@@ -137,7 +118,6 @@ jobs:
           git commit --allow-empty -m "daily: $DATE ($ATTEMPT)"
 
       - name: Push with one rebase retry
-        if: steps.daily-run.outputs.needed == 'true'
         env:
           DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
         shell: bash
