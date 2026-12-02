@@ -2,29 +2,29 @@
   "sections": {
     "history": {
       "status": "live",
-      "year": 1918,
-      "text": "Iceland becomes a sovereign state, yet remains a part of the Danish kingdom.",
-      "title": "Kingdom of Iceland",
-      "description": "Period of Icelandic statehood from 1918 to 1944",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Kingdom_of_Iceland"
+      "year": 1852,
+      "text": "Louis-Napoléon Bonaparte becomes Emperor of the French as Napoleon III.",
+      "title": "Napoleon III",
+      "description": "Emperor of the French from 1852 to 1870",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Napoleon_III"
     },
     "birthday": {
       "status": "live",
-      "name": "Madeleine of Valois (1443–1495)",
-      "birthYear": 1443,
-      "knownFor": "Regent of Navarre from 1479 to 1494",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Madeleine_of_Valois_(1443%E2%80%931495)"
+      "name": "Emperor Jianwen of Liang",
+      "birthYear": 503,
+      "knownFor": "2nd emperor of the Liang Dynasty",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Emperor_Jianwen_of_Liang"
     },
     "photo": {
       "status": "live",
-      "title": "File:Lago del Rey, Alemania, 2019-05-17, DD 53-57 PAN.jpg",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Lago_del_Rey%2C_Alemania%2C_2019-05-17%2C_DD_53-57_PAN.jpg/960px-Lago_del_Rey%2C_Alemania%2C_2019-05-17%2C_DD_53-57_PAN.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "caption": "Königssee, Germany",
-      "creator": "Diego Delso",
-      "credit": "Own work",
+      "title": "File:White-lipped tree frog (Nyctimystes infrafrenatus) Daintree.jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/White-lipped_tree_frog_%28Nyctimystes_infrafrenatus%29_Daintree.jpg/960px-White-lipped_tree_frog_%28Nyctimystes_infrafrenatus%29_Daintree.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "White-lipped tree frog (Nyctimystes infrafrenatus), Daintree Rainforest, Queensland, Australia",
+      "creator": "Charles J. Sharp",
+      "credit": "Own work, from Sharp Photography, sharpphotography.co.uk",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lago_del_Rey,_Alemania,_2019-05-17,_DD_53-57_PAN.jpg"
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:White-lipped_tree_frog_(Nyctimystes_infrafrenatus)_Daintree.jpg"
     },
     "culture": {
       "status": "live",

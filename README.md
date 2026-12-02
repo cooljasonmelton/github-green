@@ -13,42 +13,42 @@ See [automation and content-health notes](#automation-and-content-health-notes) 
 
 <!-- DAILY_CONTENT_START -->
 
-## Today — 2026-12-01
+## Today — 2026-12-02
 
 ### Photo
-![Königssee, Germany](https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Lago_del_Rey%2C_Alemania%2C_2019-05-17%2C_DD_53-57_PAN.jpg/960px-Lago_del_Rey%2C_Alemania%2C_2019-05-17%2C_DD_53-57_PAN.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+![White-lipped tree frog (Nyctimystes infrafrenatus), Daintree Rainforest, Queensland, Australia](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/White-lipped_tree_frog_%28Nyctimystes_infrafrenatus%29_Daintree.jpg/960px-White-lipped_tree_frog_%28Nyctimystes_infrafrenatus%29_Daintree.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-*Königssee, Germany* — Diego Delso. [Source](https://commons.wikimedia.org/wiki/File:Lago_del_Rey,_Alemania,_2019-05-17,_DD_53-57_PAN.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+*White-lipped tree frog (Nyctimystes infrafrenatus), Daintree Rainforest, Queensland, Australia* — Charles J. Sharp. [Source](https://commons.wikimedia.org/wiki/File:White-lipped_tree_frog_(Nyctimystes_infrafrenatus)_Daintree.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
 
 ### Word
-**resilient** — *adjective*
+**curious** — *adjective*
 
-Able to recover quickly from difficulty or change.
+Eager to know or learn something.
 
-The resilient process continued after one input failed.
+A curious question often reveals the useful edge case.
 
 ### Quote
-> There is no charm equal to tenderness of heart.
+> All that we see or seem is but a dream within a dream.
 
-— Jane Austen, *Emma*
+— Edgar Allan Poe, *A Dream Within a Dream*
 
 ### On This Day
-Iceland becomes a sovereign state, yet remains a part of the Danish kingdom.
+Louis-Napoléon Bonaparte becomes Emperor of the French as Napoleon III.
 
-[Source](https://en.wikipedia.org/wiki/Kingdom_of_Iceland)
+[Source](https://en.wikipedia.org/wiki/Napoleon_III)
 
 ### Born Today
-**Madeleine of Valois (1443–1495)** (1443) — Regent of Navarre from 1479 to 1494
+**Emperor Jianwen of Liang** (503) — 2nd emperor of the Liang Dynasty
 
-[Source](https://en.wikipedia.org/wiki/Madeleine_of_Valois_(1443%E2%80%931495))
+[Source](https://en.wikipedia.org/wiki/Emperor_Jianwen_of_Liang)
 
 ### Pop Culture
-The National Hockey League's first United States–based franchise, the Boston Bruins, plays their first game in league play at home, at the still-extant Boston Arena indoor hockey facility.
+Super Mario Bros. was released in Japan for the Nintendo Entertainment System in 1985.
 
-[Source](https://en.wikipedia.org/wiki/National_Hockey_League)
+[Source](https://en.wikipedia.org/wiki/Super_Mario_Bros.)
 
 ### Miscellaneous
-**art:** The Louvre began as a medieval fortress before becoming a museum.
+**literature:** The Gutenberg Bible was printed in Mainz around 1455.
 
 <!-- DAILY_CONTENT_END -->
 
