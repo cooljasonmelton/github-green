@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-02",
-  "generatedAt": "2026-12-02T11:47:54.355Z",
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T15:52:30.388Z",
   "sections": {
     "word": {
       "status": "local"
@@ -18,7 +18,7 @@
       "status": "live"
     },
     "culture": {
-      "status": "fallback"
+      "status": "live"
     },
     "miscellaneous": {
       "status": "local"

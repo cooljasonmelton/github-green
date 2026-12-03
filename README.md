@@ -13,42 +13,42 @@ See [automation and content-health notes](#automation-and-content-health-notes) 
 
 <!-- DAILY_CONTENT_START -->
 
-## Today — 2026-12-02
+## Today — 2026-12-03
 
 ### Photo
-![White-lipped tree frog (Nyctimystes infrafrenatus), Daintree Rainforest, Queensland, Australia](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/White-lipped_tree_frog_%28Nyctimystes_infrafrenatus%29_Daintree.jpg/960px-White-lipped_tree_frog_%28Nyctimystes_infrafrenatus%29_Daintree.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+![Point Reyes headlands, Chimney Rock Trail, Point Reyes National Seashore, California](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Chimney_Rock_Trail_Point_Reyes_December_2016_009.jpg/960px-Chimney_Rock_Trail_Point_Reyes_December_2016_009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-*White-lipped tree frog (Nyctimystes infrafrenatus), Daintree Rainforest, Queensland, Australia* — Charles J. Sharp. [Source](https://commons.wikimedia.org/wiki/File:White-lipped_tree_frog_(Nyctimystes_infrafrenatus)_Daintree.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+*Point Reyes headlands, Chimney Rock Trail, Point Reyes National Seashore, California* — King of Hearts. [Source](https://commons.wikimedia.org/wiki/File:Chimney_Rock_Trail_Point_Reyes_December_2016_009.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
 
 ### Word
-**curious** — *adjective*
+**lucid** — *adjective*
 
-Eager to know or learn something.
+Expressed clearly and easy to understand.
 
-A curious question often reveals the useful edge case.
+Her lucid explanation made the new process less intimidating.
 
 ### Quote
-> All that we see or seem is but a dream within a dream.
+> The unexamined life is not worth living.
 
-— Edgar Allan Poe, *A Dream Within a Dream*
+— Socrates, *Plato, Apology*
 
 ### On This Day
-Louis-Napoléon Bonaparte becomes Emperor of the French as Napoleon III.
+Ivan IV succeeds his father Vasili III as Grand Prince of Muscovy at the age of three.
 
-[Source](https://en.wikipedia.org/wiki/Napoleon_III)
+[Source](https://en.wikipedia.org/wiki/Ivan_the_Terrible)
 
 ### Born Today
-**Emperor Jianwen of Liang** (503) — 2nd emperor of the Liang Dynasty
+**Feliks Kibbermann** (1902) — Estonian chess player (1902–1993)
 
-[Source](https://en.wikipedia.org/wiki/Emperor_Jianwen_of_Liang)
+[Source](https://en.wikipedia.org/wiki/Feliks_Kibbermann)
 
 ### Pop Culture
-Super Mario Bros. was released in Japan for the Nintendo Entertainment System in 1985.
+Mount Marapi located in West Sumatra, Indonesia begins a sporadic series of eruptions. 23 people were killed, and 12 were injured.
 
-[Source](https://en.wikipedia.org/wiki/Super_Mario_Bros.)
+[Source](https://en.wikipedia.org/wiki/Mount_Marapi)
 
 ### Miscellaneous
-**literature:** The Gutenberg Bible was printed in Mainz around 1455.
+**space:** A day on Venus lasts longer than a Venusian year.
 
 <!-- DAILY_CONTENT_END -->
 
