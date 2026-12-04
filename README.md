@@ -13,42 +13,42 @@ See [automation and content-health notes](#automation-and-content-health-notes) 
 
 <!-- DAILY_CONTENT_START -->
 
-## Today — 2026-12-03
+## Today — 2026-12-04
 
 ### Photo
-![Point Reyes headlands, Chimney Rock Trail, Point Reyes National Seashore, California](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Chimney_Rock_Trail_Point_Reyes_December_2016_009.jpg/960px-Chimney_Rock_Trail_Point_Reyes_December_2016_009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+![Buoy tender ”Norden” laying out or retrieving buoys off the coast, Norderney, Lower Saxony, Germany](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Norderney%2C_Tonnenleger_%22Norden%22_--_2025_--_9137.jpg/960px-Norderney%2C_Tonnenleger_%22Norden%22_--_2025_--_9137.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-*Point Reyes headlands, Chimney Rock Trail, Point Reyes National Seashore, California* — King of Hearts. [Source](https://commons.wikimedia.org/wiki/File:Chimney_Rock_Trail_Point_Reyes_December_2016_009.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+*Buoy tender ”Norden” laying out or retrieving buoys off the coast, Norderney, Lower Saxony, Germany* — Dietmar Rabich. [Source](https://commons.wikimedia.org/wiki/File:Norderney,_Tonnenleger_%22Norden%22_--_2025_--_9137.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
 
 ### Word
-**lucid** — *adjective*
+**tenacious** — *adjective*
 
-Expressed clearly and easy to understand.
+Tending to keep a firm hold of something; persistent.
 
-Her lucid explanation made the new process less intimidating.
+The tenacious researcher checked each source twice.
 
 ### Quote
-> The unexamined life is not worth living.
+> To thine own self be true.
 
-— Socrates, *Plato, Apology*
+— William Shakespeare, *Hamlet, Act 1, Scene 3*
 
 ### On This Day
-Ivan IV succeeds his father Vasili III as Grand Prince of Muscovy at the age of three.
+The Battle of Lund occurs, and is the bloodiest battle in Scandinavian history.
 
-[Source](https://en.wikipedia.org/wiki/Ivan_the_Terrible)
+[Source](https://en.wikipedia.org/wiki/Battle_of_Lund)
 
 ### Born Today
-**Feliks Kibbermann** (1902) — Estonian chess player (1902–1993)
+**Reality Winner** (1991) — American intelligence translator (born 1991)
 
-[Source](https://en.wikipedia.org/wiki/Feliks_Kibbermann)
+[Source](https://en.wikipedia.org/wiki/Reality_Winner)
 
 ### Pop Culture
-Mount Marapi located in West Sumatra, Indonesia begins a sporadic series of eruptions. 23 people were killed, and 12 were injured.
+During a concert by Frank Zappa and The Mothers of Invention at the Montreux Casino, an audience member fires a flare gun into the ceiling, causing a fire that destroys the venue. The incident served as the inspiration for Deep Purple's 1973 song "Smoke on the Water".
 
-[Source](https://en.wikipedia.org/wiki/Mount_Marapi)
+[Source](https://en.wikipedia.org/wiki/Frank_Zappa)
 
 ### Miscellaneous
-**space:** A day on Venus lasts longer than a Venusian year.
+**animals:** Octopuses have three hearts.
 
 <!-- DAILY_CONTENT_END -->
 

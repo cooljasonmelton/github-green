@@ -2,37 +2,37 @@
   "sections": {
     "history": {
       "status": "live",
-      "year": 1533,
-      "text": "Ivan IV succeeds his father Vasili III as Grand Prince of Muscovy at the age of three.",
-      "title": "Ivan the Terrible",
-      "description": "Tsar of Russia from 1547 to 1584",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Ivan_the_Terrible"
+      "year": 1676,
+      "text": "The Battle of Lund occurs, and is the bloodiest battle in Scandinavian history.",
+      "title": "Battle of Lund",
+      "description": "1676 battle of the Scanian War",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Battle_of_Lund"
     },
     "birthday": {
       "status": "live",
-      "name": "Feliks Kibbermann",
-      "birthYear": 1902,
-      "knownFor": "Estonian chess player (1902–1993)",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Feliks_Kibbermann"
+      "name": "Reality Winner",
+      "birthYear": 1991,
+      "knownFor": "American intelligence translator (born 1991)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Reality_Winner"
     },
     "photo": {
       "status": "live",
-      "title": "File:Chimney Rock Trail Point Reyes December 2016 009.jpg",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Chimney_Rock_Trail_Point_Reyes_December_2016_009.jpg/960px-Chimney_Rock_Trail_Point_Reyes_December_2016_009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "caption": "Point Reyes headlands, Chimney Rock Trail, Point Reyes National Seashore, California",
-      "creator": "King of Hearts",
+      "title": "File:Norderney, Tonnenleger \"Norden\" -- 2025 -- 9137.jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Norderney%2C_Tonnenleger_%22Norden%22_--_2025_--_9137.jpg/960px-Norderney%2C_Tonnenleger_%22Norden%22_--_2025_--_9137.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Buoy tender ”Norden” laying out or retrieving buoys off the coast, Norderney, Lower Saxony, Germany",
+      "creator": "Dietmar Rabich",
       "credit": "Own work",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chimney_Rock_Trail_Point_Reyes_December_2016_009.jpg"
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Norderney,_Tonnenleger_%22Norden%22_--_2025_--_9137.jpg"
     },
     "culture": {
       "status": "live",
-      "year": 2023,
-      "text": "Mount Marapi located in West Sumatra, Indonesia begins a sporadic series of eruptions. 23 people were killed, and 12 were injured.",
-      "title": "Mount Marapi",
-      "description": "Active volcano in West Sumatra, Indonesia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Marapi"
+      "year": 1971,
+      "text": "During a concert by Frank Zappa and The Mothers of Invention at the Montreux Casino, an audience member fires a flare gun into the ceiling, causing a fire that destroys the venue. The incident served as the inspiration for Deep Purple's 1973 song \"Smoke on the Water\".",
+      "title": "Frank Zappa",
+      "description": "American musician (1940–1993)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Frank_Zappa"
     }
   }
 }
