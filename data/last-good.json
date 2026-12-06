@@ -2,37 +2,37 @@
   "sections": {
     "history": {
       "status": "live",
-      "year": 1964,
-      "text": "Vietnam War: For his heroism in battle earlier in the year, Captain Roger Donlon is awarded the first Medal of Honor of the war.",
-      "title": "Vietnam War",
-      "description": "1955–1975 war in Southeast Asia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Vietnam_War"
+      "year": 1992,
+      "text": "The Babri Masjid in Ayodhya, India, is demolished, leading to widespread riots causing the death of over 1,500 people.",
+      "title": "Babri Masjid",
+      "description": "Destroyed mosque in Ayodhya, Uttar Pradesh, India",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Babri_Masjid"
     },
     "birthday": {
       "status": "live",
-      "name": "Bryan Murray (ice hockey)",
-      "birthYear": 1942,
-      "knownFor": "Canadian professional ice hockey executive and coach",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Bryan_Murray_(ice_hockey)"
+      "name": "Peter Dimmock",
+      "birthYear": 1920,
+      "knownFor": "British sports broadcaster",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Peter_Dimmock"
     },
     "photo": {
       "status": "live",
-      "title": "File:Norderney, Tonnenleger \"Norden\" -- 2025 -- 9137.jpg",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Norderney%2C_Tonnenleger_%22Norden%22_--_2025_--_9137.jpg/960px-Norderney%2C_Tonnenleger_%22Norden%22_--_2025_--_9137.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "caption": "Buoy tender ”Norden” laying out or retrieving buoys off the coast, Norderney, Lower Saxony, Germany",
-      "creator": "Dietmar Rabich",
+      "title": "File:Painted Francolin in Bhigwan August 2025 by Tisha Mukherjee 02.jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Painted_Francolin_in_Bhigwan_August_2025_by_Tisha_Mukherjee_02.jpg/960px-Painted_Francolin_in_Bhigwan_August_2025_by_Tisha_Mukherjee_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Painted francolin (Francolinus pictus) in Bhigwan, Maharashtra, India",
+      "creator": "Tisha Mukherjee",
       "credit": "Own work",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Norderney,_Tonnenleger_%22Norden%22_--_2025_--_9137.jpg"
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Painted_Francolin_in_Bhigwan_August_2025_by_Tisha_Mukherjee_02.jpg"
     },
     "culture": {
       "status": "live",
-      "year": 1971,
-      "text": "During a concert by Frank Zappa and The Mothers of Invention at the Montreux Casino, an audience member fires a flare gun into the ceiling, causing a fire that destroys the venue. The incident served as the inspiration for Deep Purple's 1973 song \"Smoke on the Water\".",
-      "title": "Frank Zappa",
-      "description": "American musician (1940–1993)",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Frank_Zappa"
+      "year": 1933,
+      "text": "In United States v. One Book Called Ulysses Judge John M. Woolsey rules that James Joyce's novel Ulysses is not obscene despite coarse language and sexual content, a leading decision affirming free expression.",
+      "title": "United States v. One Book Called Ulysses",
+      "description": "American legal case",
+      "sourceUrl": "https://en.wikipedia.org/wiki/United_States_v._One_Book_Called_Ulysses"
     }
   }
 }
