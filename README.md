@@ -13,42 +13,42 @@ See [automation and content-health notes](#automation-and-content-health-notes) 
 
 <!-- DAILY_CONTENT_START -->
 
-## Today — 2026-12-06
+## Today — 2026-12-07
 
 ### Photo
-![Painted francolin (Francolinus pictus) in Bhigwan, Maharashtra, India](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Painted_Francolin_in_Bhigwan_August_2025_by_Tisha_Mukherjee_02.jpg/960px-Painted_Francolin_in_Bhigwan_August_2025_by_Tisha_Mukherjee_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+![Waterval boven de Panixersee (Lag da Pigniu) boven Andiast (Graubünden, Zwitserland).](https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Panixersee_%28Lag_da_Pigniu%29_boven_Andiast._26-09-2025._%28d.j.b.%29_09.jpg/960px-Panixersee_%28Lag_da_Pigniu%29_boven_Andiast._26-09-2025._%28d.j.b.%29_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-*Painted francolin (Francolinus pictus) in Bhigwan, Maharashtra, India* — Tisha Mukherjee. [Source](https://commons.wikimedia.org/wiki/File:Painted_Francolin_in_Bhigwan_August_2025_by_Tisha_Mukherjee_02.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+*Waterval boven de Panixersee (Lag da Pigniu) boven Andiast (Graubünden, Zwitserland).* — Dominicus Johannes Bergsma.. [Source](https://commons.wikimedia.org/wiki/File:Panixersee_(Lag_da_Pigniu)_boven_Andiast._26-09-2025._(d.j.b.)_09.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
 
 ### Word
-**serendipity** — *noun*
+**meticulous** — *adjective*
 
-The occurrence of a fortunate discovery by chance.
+Showing great attention to detail.
 
-Finding the note in the old book was pure serendipity.
+The meticulous inventory made the handoff straightforward.
 
 ### Quote
-> Hope is the thing with feathers.
+> Not all those who wander are lost.
 
-— Emily Dickinson, *"Hope" is the thing with feathers*
+— J. R. R. Tolkien, *The Fellowship of the Ring*
 
 ### On This Day
-The Babri Masjid in Ayodhya, India, is demolished, leading to widespread riots causing the death of over 1,500 people.
+The Conservative Party of Canada is officially registered, following the merger of the Canadian Alliance and the Progressive Conservative Party of Canada.
 
-[Source](https://en.wikipedia.org/wiki/Babri_Masjid)
+[Source](https://en.wikipedia.org/wiki/Conservative_Party_of_Canada)
 
 ### Born Today
-**Peter Dimmock** (1920) — British sports broadcaster
+**Ferenc Novák (writer)** (1791) — Hungarian Slovene Roman Catholic priest and writer
 
-[Source](https://en.wikipedia.org/wiki/Peter_Dimmock)
+[Source](https://en.wikipedia.org/wiki/Ferenc_Nov%C3%A1k_(writer))
 
 ### Pop Culture
-In United States v. One Book Called Ulysses Judge John M. Woolsey rules that James Joyce's novel Ulysses is not obscene despite coarse language and sexual content, a leading decision affirming free expression.
+Instant replay makes its debut during the Army-Navy football game in Philadelphia, Pennsylvania, United States.
 
-[Source](https://en.wikipedia.org/wiki/United_States_v._One_Book_Called_Ulysses)
+[Source](https://en.wikipedia.org/wiki/Instant_replay)
 
 ### Miscellaneous
-**geography:** Africa is the only continent that extends into all four hemispheres.
+**technology:** The first computer bug was a moth found in a relay of the Harvard Mark II.
 
 <!-- DAILY_CONTENT_END -->
 
