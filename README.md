@@ -13,42 +13,42 @@ See [automation and content-health notes](#automation-and-content-health-notes) 
 
 <!-- DAILY_CONTENT_START -->
 
-## Today — 2026-12-07
+## Today — 2026-12-08
 
 ### Photo
-![Waterval boven de Panixersee (Lag da Pigniu) boven Andiast (Graubünden, Zwitserland).](https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Panixersee_%28Lag_da_Pigniu%29_boven_Andiast._26-09-2025._%28d.j.b.%29_09.jpg/960px-Panixersee_%28Lag_da_Pigniu%29_boven_Andiast._26-09-2025._%28d.j.b.%29_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+![This stained-glass window from a church in Kłodzko depicts the Virgin Mary as the Immaculate Conception. Today is the Feast of the Immaculate Conception in the Latin Rite of the Catholic Church.](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/2014_K%C5%82odzko%2C_ko%C5%9Bci%C3%B3%C5%82_Matki_Bo%C5%BCej_R%C3%B3%C5%BCa%C5%84cowej_32.JPG/960px-2014_K%C5%82odzko%2C_ko%C5%9Bci%C3%B3%C5%82_Matki_Bo%C5%BCej_R%C3%B3%C5%BCa%C5%84cowej_32.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-*Waterval boven de Panixersee (Lag da Pigniu) boven Andiast (Graubünden, Zwitserland).* — Dominicus Johannes Bergsma.. [Source](https://commons.wikimedia.org/wiki/File:Panixersee_(Lag_da_Pigniu)_boven_Andiast._26-09-2025._(d.j.b.)_09.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+*This stained-glass window from a church in Kłodzko depicts the Virgin Mary as the Immaculate Conception. Today is the Feast of the Immaculate Conception in the Latin Rite of the Catholic Church.* — Jacek Halicki. [Source](https://commons.wikimedia.org/wiki/File:2014_K%C5%82odzko,_ko%C5%9Bci%C3%B3%C5%82_Matki_Bo%C5%BCej_R%C3%B3%C5%BCa%C5%84cowej_32.JPG) · [CC BY-SA 3.0 pl](https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en)
 
 ### Word
-**meticulous** — *adjective*
+**resilient** — *adjective*
 
-Showing great attention to detail.
+Able to recover quickly from difficulty or change.
 
-The meticulous inventory made the handoff straightforward.
+The resilient process continued after one input failed.
 
 ### Quote
-> Not all those who wander are lost.
+> There is no charm equal to tenderness of heart.
 
-— J. R. R. Tolkien, *The Fellowship of the Ring*
+— Jane Austen, *Emma*
 
 ### On This Day
-The Conservative Party of Canada is officially registered, following the merger of the Canadian Alliance and the Progressive Conservative Party of Canada.
+Columbus nightclub shooting: Nathan Gale opens fire at the Alrosa Villa nightclub in Columbus, Ohio, killing former Pantera guitarist Dimebag Darrell and three others before being shot dead by a police officer.
 
-[Source](https://en.wikipedia.org/wiki/Conservative_Party_of_Canada)
+[Source](https://en.wikipedia.org/wiki/Columbus_nightclub_shooting)
 
 ### Born Today
-**Ferenc Novák (writer)** (1791) — Hungarian Slovene Roman Catholic priest and writer
+**Juan Ricardo Faccio** (1936) — Uruguayan footballer and manager (1936–2024)
 
-[Source](https://en.wikipedia.org/wiki/Ferenc_Nov%C3%A1k_(writer))
+[Source](https://en.wikipedia.org/wiki/Juan_Ricardo_Faccio)
 
 ### Pop Culture
-Instant replay makes its debut during the Army-Navy football game in Philadelphia, Pennsylvania, United States.
+Super Mario Bros. was released in Japan for the Nintendo Entertainment System in 1985.
 
-[Source](https://en.wikipedia.org/wiki/Instant_replay)
+[Source](https://en.wikipedia.org/wiki/Super_Mario_Bros.)
 
 ### Miscellaneous
-**technology:** The first computer bug was a moth found in a relay of the Harvard Mark II.
+**art:** The Louvre began as a medieval fortress before becoming a museum.
 
 <!-- DAILY_CONTENT_END -->
 
