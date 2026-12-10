@@ -13,42 +13,42 @@ See [automation and content-health notes](#automation-and-content-health-notes) 
 
 <!-- DAILY_CONTENT_START -->
 
-## Today — 2026-12-08
+## Today — 2026-12-09
 
 ### Photo
-![This stained-glass window from a church in Kłodzko depicts the Virgin Mary as the Immaculate Conception. Today is the Feast of the Immaculate Conception in the Latin Rite of the Catholic Church.](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/2014_K%C5%82odzko%2C_ko%C5%9Bci%C3%B3%C5%82_Matki_Bo%C5%BCej_R%C3%B3%C5%BCa%C5%84cowej_32.JPG/960px-2014_K%C5%82odzko%2C_ko%C5%9Bci%C3%B3%C5%82_Matki_Bo%C5%BCej_R%C3%B3%C5%BCa%C5%84cowej_32.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+![White-throated kingfisher (Halcyon smyrnensis) in Keoladeo National Park, India](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/013_White-throated_kingfisher_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg/960px-013_White-throated_kingfisher_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-*This stained-glass window from a church in Kłodzko depicts the Virgin Mary as the Immaculate Conception. Today is the Feast of the Immaculate Conception in the Latin Rite of the Catholic Church.* — Jacek Halicki. [Source](https://commons.wikimedia.org/wiki/File:2014_K%C5%82odzko,_ko%C5%9Bci%C3%B3%C5%82_Matki_Bo%C5%BCej_R%C3%B3%C5%BCa%C5%84cowej_32.JPG) · [CC BY-SA 3.0 pl](https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en)
+*White-throated kingfisher (Halcyon smyrnensis) in Keoladeo National Park, India* — Giles Laurent. [Source](https://commons.wikimedia.org/wiki/File:013_White-throated_kingfisher_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
 
 ### Word
-**resilient** — *adjective*
+**curious** — *adjective*
 
-Able to recover quickly from difficulty or change.
+Eager to know or learn something.
 
-The resilient process continued after one input failed.
+A curious question often reveals the useful edge case.
 
 ### Quote
-> There is no charm equal to tenderness of heart.
+> All that we see or seem is but a dream within a dream.
 
-— Jane Austen, *Emma*
+— Edgar Allan Poe, *A Dream Within a Dream*
 
 ### On This Day
-Columbus nightclub shooting: Nathan Gale opens fire at the Alrosa Villa nightclub in Columbus, Ohio, killing former Pantera guitarist Dimebag Darrell and three others before being shot dead by a police officer.
+An Aeroflot Lisunov Li-2 crashes near Anadyr, killing all 12 people on board.
 
-[Source](https://en.wikipedia.org/wiki/Columbus_nightclub_shooting)
+[Source](https://en.wikipedia.org/wiki/Aeroflot)
 
 ### Born Today
-**Juan Ricardo Faccio** (1936) — Uruguayan footballer and manager (1936–2024)
+**Jean de Brunhoff** (1899) — French artist and writer
 
-[Source](https://en.wikipedia.org/wiki/Juan_Ricardo_Faccio)
+[Source](https://en.wikipedia.org/wiki/Jean_de_Brunhoff)
 
 ### Pop Culture
-Super Mario Bros. was released in Japan for the Nintendo Entertainment System in 1985.
+In the leadup to the Iraq War, US CENTCOM commander Tommy Franks holds a second phase of Exercise Internal Look '03, at As Sayliyah in Qatar, testing new command and control technologies and serving as a simulated rehearsal of three different scenarios for Operations Plan (OPLAN) 1003V. The exercise had no combat troops, consisting entirely of computerized wargames at a command post. OPLAN 1003V was the last in a series of versions of OPLAN 1003, the main blueprint for the upcoming US invasion.
 
-[Source](https://en.wikipedia.org/wiki/Super_Mario_Bros.)
+[Source](https://en.wikipedia.org/wiki/Iraq_War)
 
 ### Miscellaneous
-**art:** The Louvre began as a medieval fortress before becoming a museum.
+**literature:** The Gutenberg Bible was printed in Mainz around 1455.
 
 <!-- DAILY_CONTENT_END -->
 
