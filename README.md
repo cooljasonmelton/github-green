@@ -13,42 +13,46 @@ See [automation and content-health notes](#automation-and-content-health-notes) 
 
 <!-- DAILY_CONTENT_START -->
 
-## Today — 2026-12-09
+## Today — 2026-12-10
 
 ### Photo
-![White-throated kingfisher (Halcyon smyrnensis) in Keoladeo National Park, India](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/013_White-throated_kingfisher_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg/960px-013_White-throated_kingfisher_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+![Tea plantations carpet the hills of Ketti Valley, vegetable fields in the foreground, Nilgiris, Tamil Nadu, India](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Vegetables_Tea_Fields_Nilgiris_Nov25_A7CR_09820-4_HDR1.jpg/960px-Vegetables_Tea_Fields_Nilgiris_Nov25_A7CR_09820-4_HDR1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-*White-throated kingfisher (Halcyon smyrnensis) in Keoladeo National Park, India* — Giles Laurent. [Source](https://commons.wikimedia.org/wiki/File:013_White-throated_kingfisher_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+*Tea plantations carpet the hills of Ketti Valley, vegetable fields in the foreground, Nilgiris, Tamil Nadu, India* — This Photo was taken by Timothy A. Gonsalves.  Feel free to use my photos, but please mention me as the author.  I would much appreciate if you send me an email tagooty@yahoo.com or write on my talk page, for my information.  Please contact me before commercial use.
+
+
+
+Please do not upload an edited image here without consulting me.  I would like to make corrections only at my own source to ensure that the changes improve the image and are preserved.Otherwise you may upload an edited image with a new name. Please use one of the templates derivative or extract.. [Source](https://commons.wikimedia.org/wiki/File:Vegetables_Tea_Fields_Nilgiris_Nov25_A7CR_09820-4_HDR1.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
 
 ### Word
-**curious** — *adjective*
+**lucid** — *adjective*
 
-Eager to know or learn something.
+Expressed clearly and easy to understand.
 
-A curious question often reveals the useful edge case.
+Her lucid explanation made the new process less intimidating.
 
 ### Quote
-> All that we see or seem is but a dream within a dream.
+> The unexamined life is not worth living.
 
-— Edgar Allan Poe, *A Dream Within a Dream*
+— Socrates, *Plato, Apology*
 
 ### On This Day
-An Aeroflot Lisunov Li-2 crashes near Anadyr, killing all 12 people on board.
+Rwandan genocide: Maurice Baril, military advisor to the U.N. Secretary-General and head of the Military Division of the Department of Peacekeeping Operations, recommends that UNAMIR stand down.
 
-[Source](https://en.wikipedia.org/wiki/Aeroflot)
+[Source](https://en.wikipedia.org/wiki/Rwandan_genocide)
 
 ### Born Today
-**Jean de Brunhoff** (1899) — French artist and writer
+**Olivier Messiaen** (1908) — French composer (1908–1992)
 
-[Source](https://en.wikipedia.org/wiki/Jean_de_Brunhoff)
+[Source](https://en.wikipedia.org/wiki/Olivier_Messiaen)
 
 ### Pop Culture
-In the leadup to the Iraq War, US CENTCOM commander Tommy Franks holds a second phase of Exercise Internal Look '03, at As Sayliyah in Qatar, testing new command and control technologies and serving as a simulated rehearsal of three different scenarios for Operations Plan (OPLAN) 1003V. The exercise had no combat troops, consisting entirely of computerized wargames at a command post. OPLAN 1003V was the last in a series of versions of OPLAN 1003, the main blueprint for the upcoming US invasion.
+Super Mario Bros. was released in Japan for the Nintendo Entertainment System in 1985.
 
-[Source](https://en.wikipedia.org/wiki/Iraq_War)
+[Source](https://en.wikipedia.org/wiki/Super_Mario_Bros.)
 
 ### Miscellaneous
-**literature:** The Gutenberg Bible was printed in Mainz around 1455.
+**space:** A day on Venus lasts longer than a Venusian year.
 
 <!-- DAILY_CONTENT_END -->
 
