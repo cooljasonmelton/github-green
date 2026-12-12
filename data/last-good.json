@@ -2,18 +2,18 @@
   "sections": {
     "history": {
       "status": "live",
-      "year": 1925,
-      "text": "Roman Catholic papal encyclical Quas primas introduces the Feast of Christ the King.",
-      "title": "Pope",
-      "description": "Head of the Catholic Church",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Pope"
+      "year": 1254,
+      "text": "Election of pope Alexander IV following the death of pope Innocent IV a couple of days prior.",
+      "title": "1254 papal election",
+      "description": "Election of Catholic Pope Alexander IV",
+      "sourceUrl": "https://en.wikipedia.org/wiki/1254_papal_election"
     },
     "birthday": {
       "status": "live",
-      "name": "Annie Jump Cannon",
-      "birthYear": 1863,
-      "knownFor": "American astronomer (1863–1941)",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Annie_Jump_Cannon"
+      "name": "Bob Pettit",
+      "birthYear": 1932,
+      "knownFor": "American basketball player and coach (1932–2026)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Bob_Pettit"
     },
     "photo": {
       "status": "live",

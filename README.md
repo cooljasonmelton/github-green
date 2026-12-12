@@ -13,42 +13,42 @@ See [automation and content-health notes](#automation-and-content-health-notes) 
 
 <!-- DAILY_CONTENT_START -->
 
-## Today — 2026-12-11
+## Today — 2026-12-12
 
 ### Photo
-![JR East 701 series N12 electric multiple unit between Naijōshi and Kawabe on the Ōu Main Line, Japan](https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Ou-Line-Series701-N12.jpg/960px-Ou-Line-Series701-N12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+![Breil-Brigels. Lag da Breil. Reservoir with low water level.](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Breil-Brigels._%28actm%29_02.jpg/960px-Breil-Brigels._%28actm%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-*JR East 701 series N12 electric multiple unit between Naijōshi and Kawabe on the Ōu Main Line, Japan* — MaedaAkihiko. [Source](https://commons.wikimedia.org/wiki/File:Ou-Line-Series701-N12.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+*Breil-Brigels. Lag da Breil. Reservoir with low water level.* — Agnes Monkelbaan. [Source](https://commons.wikimedia.org/wiki/File:Breil-Brigels._(actm)_02.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
 
 ### Word
-**tenacious** — *adjective*
+**pragmatic** — *adjective*
 
-Tending to keep a firm hold of something; persistent.
+Dealing with problems in a practical way.
 
-The tenacious researcher checked each source twice.
+A pragmatic plan focused on the smallest useful next step.
 
 ### Quote
-> To thine own self be true.
+> I have measured out my life with coffee spoons.
 
-— William Shakespeare, *Hamlet, Act 1, Scene 3*
+— T. S. Eliot, *The Love Song of J. Alfred Prufrock*
 
 ### On This Day
-Roman Catholic papal encyclical Quas primas introduces the Feast of Christ the King.
+Election of pope Alexander IV following the death of pope Innocent IV a couple of days prior.
 
-[Source](https://en.wikipedia.org/wiki/Pope)
+[Source](https://en.wikipedia.org/wiki/1254_papal_election)
 
 ### Born Today
-**Annie Jump Cannon** (1863) — American astronomer (1863–1941)
+**Bob Pettit** (1932) — American basketball player and coach (1932–2026)
 
-[Source](https://en.wikipedia.org/wiki/Annie_Jump_Cannon)
+[Source](https://en.wikipedia.org/wiki/Bob_Pettit)
 
 ### Pop Culture
-Finnish game developer Rovio Entertainment releases the hit mobile game Angry Birds internationally on iOS.
+Super Mario Bros. was released in Japan for the Nintendo Entertainment System in 1985.
 
-[Source](https://en.wikipedia.org/wiki/Rovio_Entertainment)
+[Source](https://en.wikipedia.org/wiki/Super_Mario_Bros.)
 
 ### Miscellaneous
-**animals:** Octopuses have three hearts.
+**science:** Light from the Sun reaches Earth in about eight minutes and twenty seconds.
 
 <!-- DAILY_CONTENT_END -->
 
