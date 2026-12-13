@@ -3,22 +3,22 @@
   "providers": {
     "history": {
       "consecutiveFailures": 0,
-      "lastCheckedDate": "2026-12-12",
+      "lastCheckedDate": "2026-12-13",
       "lastFailureDate": "2026-09-13",
       "lastOutcome": "success",
       "alerted": false
     },
     "birthday": {
       "consecutiveFailures": 0,
-      "lastCheckedDate": "2026-12-12",
+      "lastCheckedDate": "2026-12-13",
       "lastFailureDate": "2026-09-13",
       "lastOutcome": "success",
       "alerted": false
     },
     "photo": {
-      "consecutiveFailures": 1,
-      "lastCheckedDate": "2026-12-12",
-      "lastFailureDate": "2026-12-12",
+      "consecutiveFailures": 2,
+      "lastCheckedDate": "2026-12-13",
+      "lastFailureDate": "2026-12-13",
       "lastOutcome": "failure",
       "alerted": false
     }
