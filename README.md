@@ -13,42 +13,42 @@ See [automation and content-health notes](#automation-and-content-health-notes) 
 
 <!-- DAILY_CONTENT_START -->
 
-## Today — 2026-12-13
+## Today — 2026-12-14
 
 ### Photo
-![Breil-Brigels. Lag da Breil. Reservoir with low water level.](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Breil-Brigels._%28actm%29_02.jpg/960px-Breil-Brigels._%28actm%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+![Corridor inside of castle Hohenwerfen, Werfen, near Salzburg, Austria. The medieval rock castle, situated on a 623 metres (2,044&nbsp;ft) precipice overlooking the town of Werfen in the Salzach valley. The fortress is a "sister" of Hohensalzburg Fortress, both built by the Archbishops of Salzburg in the 11th century.](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Castillo_de_Hohenwerfen%2C_Werfen%2C_Austria%2C_2019-05-17%2C_DD_119.jpg/960px-Castillo_de_Hohenwerfen%2C_Werfen%2C_Austria%2C_2019-05-17%2C_DD_119.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-*Breil-Brigels. Lag da Breil. Reservoir with low water level.* — Agnes Monkelbaan. [Source](https://commons.wikimedia.org/wiki/File:Breil-Brigels._(actm)_02.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+*Corridor inside of castle Hohenwerfen, Werfen, near Salzburg, Austria. The medieval rock castle, situated on a 623 metres (2,044&nbsp;ft) precipice overlooking the town of Werfen in the Salzach valley. The fortress is a "sister" of Hohensalzburg Fortress, both built by the Archbishops of Salzburg in the 11th century.* — Diego Delso. [Source](https://commons.wikimedia.org/wiki/File:Castillo_de_Hohenwerfen,_Werfen,_Austria,_2019-05-17,_DD_119.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
 
 ### Word
-**serendipity** — *noun*
+**meticulous** — *adjective*
 
-The occurrence of a fortunate discovery by chance.
+Showing great attention to detail.
 
-Finding the note in the old book was pure serendipity.
+The meticulous inventory made the handoff straightforward.
 
 ### Quote
-> Hope is the thing with feathers.
+> Not all those who wander are lost.
 
-— Emily Dickinson, *"Hope" is the thing with feathers*
+— J. R. R. Tolkien, *The Fellowship of the Ring*
 
 ### On This Day
-The Troubles: Attack on Derryard checkpoint: The Provisional Irish Republican Army launches an attack on a British Army temporary vehicle checkpoint near Rosslea, Northern Ireland. Two British soldiers are killed and two others are wounded.
+The Theresian Military Academy is founded in Wiener Neustadt, Austria.
 
-[Source](https://en.wikipedia.org/wiki/The_Troubles)
+[Source](https://en.wikipedia.org/wiki/Theresian_Military_Academy)
 
 ### Born Today
-**Jeff Baxter** (1948) — American musician (born 1948)
+**Helle Thorning-Schmidt** (1966) — Prime Minister of Denmark from 2011 to 2015
 
-[Source](https://en.wikipedia.org/wiki/Jeff_Baxter)
+[Source](https://en.wikipedia.org/wiki/Helle_Thorning-Schmidt)
 
 ### Pop Culture
-English Civil War: The Battle of Alton takes place in Hampshire.
+Thomas T. Goldsmith Jr. and Estle Ray Mann are granted a patent for their cathode-ray tube amusement device, the earliest known interactive electronic game.
 
-[Source](https://en.wikipedia.org/wiki/English_Civil_War)
+[Source](https://en.wikipedia.org/wiki/Thomas_T._Goldsmith_Jr.)
 
 ### Miscellaneous
-**geography:** Africa is the only continent that extends into all four hemispheres.
+**technology:** The first computer bug was a moth found in a relay of the Harvard Mark II.
 
 <!-- DAILY_CONTENT_END -->
 
