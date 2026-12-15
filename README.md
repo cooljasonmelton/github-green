@@ -38,12 +38,12 @@ A gas explosion at Mitsubishi Hōjō coal mine, in Kyushu, Japan, kills 687.
 [Source](https://en.wikipedia.org/wiki/H%C5%8Dj%C5%8D_Coal_Mine_Disaster)
 
 ### Born Today
-**Stan Kenton** (1911) — American pop and jazz pianist and bandleader (1911–1979)
+**Harold Abrahams** (1899) — English track and field athlete (1899-1978)
 
-[Source](https://en.wikipedia.org/wiki/Stan_Kenton)
+[Source](https://en.wikipedia.org/wiki/Harold_Abrahams)
 
 ### Pop Culture
-Gone with the Wind (highest inflation adjusted grossing film) receives its premiere at Loew's Grand Theatre in Atlanta, Georgia, United States.
+Gone with the Wind (the highest-grossing film of all-time when adjusted for inflation) receives its premiere at Loew's Grand Theatre in Atlanta, Georgia, United States.
 
 [Source](https://en.wikipedia.org/wiki/Gone_with_the_Wind_(film))
 
