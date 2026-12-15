@@ -13,42 +13,42 @@ See [automation and content-health notes](#automation-and-content-health-notes) 
 
 <!-- DAILY_CONTENT_START -->
 
-## Today — 2026-12-14
+## Today — 2026-12-15
 
 ### Photo
-![Corridor inside of castle Hohenwerfen, Werfen, near Salzburg, Austria. The medieval rock castle, situated on a 623 metres (2,044&nbsp;ft) precipice overlooking the town of Werfen in the Salzach valley. The fortress is a "sister" of Hohensalzburg Fortress, both built by the Archbishops of Salzburg in the 11th century.](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Castillo_de_Hohenwerfen%2C_Werfen%2C_Austria%2C_2019-05-17%2C_DD_119.jpg/960px-Castillo_de_Hohenwerfen%2C_Werfen%2C_Austria%2C_2019-05-17%2C_DD_119.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+![Polar scientific diver in an ice well at a French scientific base in Antarctica.](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Ice_tube.jpg/960px-Ice_tube.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-*Corridor inside of castle Hohenwerfen, Werfen, near Salzburg, Austria. The medieval rock castle, situated on a 623 metres (2,044&nbsp;ft) precipice overlooking the town of Werfen in the Salzach valley. The fortress is a "sister" of Hohensalzburg Fortress, both built by the Archbishops of Salzburg in the 11th century.* — Diego Delso. [Source](https://commons.wikimedia.org/wiki/File:Castillo_de_Hohenwerfen,_Werfen,_Austria,_2019-05-17,_DD_119.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+*Polar scientific diver in an ice well at a French scientific base in Antarctica.* — Erwan AMICE. [Source](https://commons.wikimedia.org/wiki/File:Ice_tube.jpg) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)
 
 ### Word
-**meticulous** — *adjective*
+**resilient** — *adjective*
 
-Showing great attention to detail.
+Able to recover quickly from difficulty or change.
 
-The meticulous inventory made the handoff straightforward.
+The resilient process continued after one input failed.
 
 ### Quote
-> Not all those who wander are lost.
+> There is no charm equal to tenderness of heart.
 
-— J. R. R. Tolkien, *The Fellowship of the Ring*
+— Jane Austen, *Emma*
 
 ### On This Day
-The Theresian Military Academy is founded in Wiener Neustadt, Austria.
+A gas explosion at Mitsubishi Hōjō coal mine, in Kyushu, Japan, kills 687.
 
-[Source](https://en.wikipedia.org/wiki/Theresian_Military_Academy)
+[Source](https://en.wikipedia.org/wiki/H%C5%8Dj%C5%8D_Coal_Mine_Disaster)
 
 ### Born Today
-**Helle Thorning-Schmidt** (1966) — Prime Minister of Denmark from 2011 to 2015
+**Stan Kenton** (1911) — American pop and jazz pianist and bandleader (1911–1979)
 
-[Source](https://en.wikipedia.org/wiki/Helle_Thorning-Schmidt)
+[Source](https://en.wikipedia.org/wiki/Stan_Kenton)
 
 ### Pop Culture
-Thomas T. Goldsmith Jr. and Estle Ray Mann are granted a patent for their cathode-ray tube amusement device, the earliest known interactive electronic game.
+Gone with the Wind (highest inflation adjusted grossing film) receives its premiere at Loew's Grand Theatre in Atlanta, Georgia, United States.
 
-[Source](https://en.wikipedia.org/wiki/Thomas_T._Goldsmith_Jr.)
+[Source](https://en.wikipedia.org/wiki/Gone_with_the_Wind_(film))
 
 ### Miscellaneous
-**technology:** The first computer bug was a moth found in a relay of the Harvard Mark II.
+**art:** The Louvre began as a medieval fortress before becoming a museum.
 
 <!-- DAILY_CONTENT_END -->
 

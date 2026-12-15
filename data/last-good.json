@@ -2,37 +2,37 @@
   "sections": {
     "history": {
       "status": "live",
-      "year": 1751,
-      "text": "The Theresian Military Academy is founded in Wiener Neustadt, Austria.",
-      "title": "Theresian Military Academy",
-      "description": "Military academy of the Austrian Armed Forces in Wiener Neustadt, Lower Austria",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Theresian_Military_Academy"
+      "year": 1914,
+      "text": "A gas explosion at Mitsubishi Hōjō coal mine, in Kyushu, Japan, kills 687.",
+      "title": "Hōjō Coal Mine Disaster",
+      "description": "1914 mine explosion in Japan",
+      "sourceUrl": "https://en.wikipedia.org/wiki/H%C5%8Dj%C5%8D_Coal_Mine_Disaster"
     },
     "birthday": {
       "status": "live",
-      "name": "Helle Thorning-Schmidt",
-      "birthYear": 1966,
-      "knownFor": "Prime Minister of Denmark from 2011 to 2015",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Helle_Thorning-Schmidt"
+      "name": "Stan Kenton",
+      "birthYear": 1911,
+      "knownFor": "American pop and jazz pianist and bandleader (1911–1979)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Stan_Kenton"
     },
     "photo": {
       "status": "live",
-      "title": "File:Castillo de Hohenwerfen, Werfen, Austria, 2019-05-17, DD 119.jpg",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Castillo_de_Hohenwerfen%2C_Werfen%2C_Austria%2C_2019-05-17%2C_DD_119.jpg/960px-Castillo_de_Hohenwerfen%2C_Werfen%2C_Austria%2C_2019-05-17%2C_DD_119.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "caption": "Corridor inside of castle Hohenwerfen, Werfen, near Salzburg, Austria. The medieval rock castle, situated on a 623 metres (2,044&nbsp;ft) precipice overlooking the town of Werfen in the Salzach valley. The fortress is a \"sister\" of Hohensalzburg Fortress, both built by the Archbishops of Salzburg in the 11th century.",
-      "creator": "Diego Delso",
+      "title": "File:Ice tube.jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Ice_tube.jpg/960px-Ice_tube.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Polar scientific diver in an ice well at a French scientific base in Antarctica.",
+      "creator": "Erwan AMICE",
       "credit": "Own work",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Castillo_de_Hohenwerfen,_Werfen,_Austria,_2019-05-17,_DD_119.jpg"
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ice_tube.jpg"
     },
     "culture": {
       "status": "live",
-      "year": 1948,
-      "text": "Thomas T. Goldsmith Jr. and Estle Ray Mann are granted a patent for their cathode-ray tube amusement device, the earliest known interactive electronic game.",
-      "title": "Thomas T. Goldsmith Jr.",
-      "description": "American physics professor (1910–2009)",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Thomas_T._Goldsmith_Jr."
+      "year": 1939,
+      "text": "Gone with the Wind (highest inflation adjusted grossing film) receives its premiere at Loew's Grand Theatre in Atlanta, Georgia, United States.",
+      "title": "Gone with the Wind (film)",
+      "description": "1939 film by Victor Fleming",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Gone_with_the_Wind_(film)"
     }
   }
 }
