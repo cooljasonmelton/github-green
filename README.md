@@ -13,42 +13,42 @@ See [automation and content-health notes](#automation-and-content-health-notes) 
 
 <!-- DAILY_CONTENT_START -->
 
-## Today — 2026-12-15
+## Today — 2026-12-16
 
 ### Photo
-![Polar scientific diver in an ice well at a French scientific base in Antarctica.](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Ice_tube.jpg/960px-Ice_tube.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+![Common tree snake (Dendrelaphis punctulatus), Daintree River, Daintree Rainforest, Queensland, Australia](https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Common_tree_snake_%28Dendrelaphis_punctulatus%29_Daintree_4.jpg/960px-Common_tree_snake_%28Dendrelaphis_punctulatus%29_Daintree_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-*Polar scientific diver in an ice well at a French scientific base in Antarctica.* — Erwan AMICE. [Source](https://commons.wikimedia.org/wiki/File:Ice_tube.jpg) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)
+*Common tree snake (Dendrelaphis punctulatus), Daintree River, Daintree Rainforest, Queensland, Australia* — Charles J. Sharp. [Source](https://commons.wikimedia.org/wiki/File:Common_tree_snake_(Dendrelaphis_punctulatus)_Daintree_4.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
 
 ### Word
-**resilient** — *adjective*
+**curious** — *adjective*
 
-Able to recover quickly from difficulty or change.
+Eager to know or learn something.
 
-The resilient process continued after one input failed.
+A curious question often reveals the useful edge case.
 
 ### Quote
-> There is no charm equal to tenderness of heart.
+> All that we see or seem is but a dream within a dream.
 
-— Jane Austen, *Emma*
+— Edgar Allan Poe, *A Dream Within a Dream*
 
 ### On This Day
-A gas explosion at Mitsubishi Hōjō coal mine, in Kyushu, Japan, kills 687.
+English Interregnum: The Protectorate: Oliver Cromwell becomes Lord Protector of the Commonwealth of England, Scotland and Ireland.
 
-[Source](https://en.wikipedia.org/wiki/H%C5%8Dj%C5%8D_Coal_Mine_Disaster)
+[Source](https://en.wikipedia.org/wiki/Interregnum_(England))
 
 ### Born Today
-**Harold Abrahams** (1899) — English track and field athlete (1899-1978)
+**John Selden** (1584) — English jurist (1584–1654)
 
-[Source](https://en.wikipedia.org/wiki/Harold_Abrahams)
+[Source](https://en.wikipedia.org/wiki/John_Selden)
 
 ### Pop Culture
-Gone with the Wind (the highest-grossing film of all-time when adjusted for inflation) receives its premiere at Loew's Grand Theatre in Atlanta, Georgia, United States.
+The first two in a series of four severe earthquakes occur in the vicinity of New Madrid, Missouri.
 
-[Source](https://en.wikipedia.org/wiki/Gone_with_the_Wind_(film))
+[Source](https://en.wikipedia.org/wiki/1811%E2%80%931812_New_Madrid_earthquakes)
 
 ### Miscellaneous
-**art:** The Louvre began as a medieval fortress before becoming a museum.
+**literature:** The Gutenberg Bible was printed in Mainz around 1455.
 
 <!-- DAILY_CONTENT_END -->
 
