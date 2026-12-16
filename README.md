@@ -38,9 +38,9 @@ English Interregnum: The Protectorate: Oliver Cromwell becomes Lord Protector of
 [Source](https://en.wikipedia.org/wiki/Interregnum_(England))
 
 ### Born Today
-**Jerome Weston, 2nd Earl of Portland** (1605) — English diplomat and landowner
+**John Selden** (1584) — English jurist (1584–1654)
 
-[Source](https://en.wikipedia.org/wiki/Jerome_Weston%2C_2nd_Earl_of_Portland)
+[Source](https://en.wikipedia.org/wiki/John_Selden)
 
 ### Pop Culture
 The first two in a series of four severe earthquakes occur in the vicinity of New Madrid, Missouri.
