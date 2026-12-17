@@ -13,42 +13,44 @@ See [automation and content-health notes](#automation-and-content-health-notes) 
 
 <!-- DAILY_CONTENT_START -->
 
-## Today — 2026-12-16
+## Today — 2026-12-17
 
 ### Photo
-![Common tree snake (Dendrelaphis punctulatus), Daintree River, Daintree Rainforest, Queensland, Australia](https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Common_tree_snake_%28Dendrelaphis_punctulatus%29_Daintree_4.jpg/960px-Common_tree_snake_%28Dendrelaphis_punctulatus%29_Daintree_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+![Paro Taktsang monastery in the upper Paro valley of Bhutan. Also known as the Taktsang Palphug Monastery and the Tiger's Nest, it is located in the cliffside of a mountain, around a cave where Guru Padmasambhava meditated and practiced Vajrayana Buddhism in the early 9th century. It was built in 1692 by 4th Druk Desi Tenzin Rabgye. Today is the national day of Bhutan.](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Paro_Taktsang%2C_Bhutan_%28edited%29.jpg/960px-Paro_Taktsang%2C_Bhutan_%28edited%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-*Common tree snake (Dendrelaphis punctulatus), Daintree River, Daintree Rainforest, Queensland, Australia* — Charles J. Sharp. [Source](https://commons.wikimedia.org/wiki/File:Common_tree_snake_(Dendrelaphis_punctulatus)_Daintree_4.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+*Paro Taktsang monastery in the upper Paro valley of Bhutan. Also known as the Taktsang Palphug Monastery and the Tiger's Nest, it is located in the cliffside of a mountain, around a cave where Guru Padmasambhava meditated and practiced Vajrayana Buddhism in the early 9th century. It was built in 1692 by 4th Druk Desi Tenzin Rabgye. Today is the national day of Bhutan.* — Original:  Nina R from Africa
+
+Derivative work:  UnpetitproleX. [Source](https://commons.wikimedia.org/wiki/File:Paro_Taktsang,_Bhutan_(edited).jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
 
 ### Word
-**curious** — *adjective*
+**lucid** — *adjective*
 
-Eager to know or learn something.
+Expressed clearly and easy to understand.
 
-A curious question often reveals the useful edge case.
+Her lucid explanation made the new process less intimidating.
 
 ### Quote
-> All that we see or seem is but a dream within a dream.
+> The unexamined life is not worth living.
 
-— Edgar Allan Poe, *A Dream Within a Dream*
+— Socrates, *Plato, Apology*
 
 ### On This Day
-English Interregnum: The Protectorate: Oliver Cromwell becomes Lord Protector of the Commonwealth of England, Scotland and Ireland.
+Antanas Smetona assumes power in Lithuania as the 1926 coup d'état is successful.
 
-[Source](https://en.wikipedia.org/wiki/Interregnum_(England))
+[Source](https://en.wikipedia.org/wiki/Antanas_Smetona)
 
 ### Born Today
-**John Selden** (1584) — English jurist (1584–1654)
+**Irving Petlin** (1934) — American painter and print maker (1934–2018)
 
-[Source](https://en.wikipedia.org/wiki/John_Selden)
+[Source](https://en.wikipedia.org/wiki/Irving_Petlin)
 
 ### Pop Culture
-The first two in a series of four severe earthquakes occur in the vicinity of New Madrid, Missouri.
+The Simpsons premieres on television with the episode "Simpsons Roasting on an Open Fire".
 
-[Source](https://en.wikipedia.org/wiki/1811%E2%80%931812_New_Madrid_earthquakes)
+[Source](https://en.wikipedia.org/wiki/The_Simpsons)
 
 ### Miscellaneous
-**literature:** The Gutenberg Bible was printed in Mainz around 1455.
+**space:** A day on Venus lasts longer than a Venusian year.
 
 <!-- DAILY_CONTENT_END -->
 

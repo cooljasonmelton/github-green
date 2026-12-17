@@ -2,37 +2,37 @@
   "sections": {
     "history": {
       "status": "live",
-      "year": 1653,
-      "text": "English Interregnum: The Protectorate: Oliver Cromwell becomes Lord Protector of the Commonwealth of England, Scotland and Ireland.",
-      "title": "Interregnum (England)",
-      "description": "Period in English history",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Interregnum_(England)"
+      "year": 1926,
+      "text": "Antanas Smetona assumes power in Lithuania as the 1926 coup d'état is successful.",
+      "title": "Antanas Smetona",
+      "description": "1st President of Lithuania (1919–1920, 1926–1940)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Antanas_Smetona"
     },
     "birthday": {
       "status": "live",
-      "name": "John Selden",
-      "birthYear": 1584,
-      "knownFor": "English jurist (1584–1654)",
-      "sourceUrl": "https://en.wikipedia.org/wiki/John_Selden"
+      "name": "Irving Petlin",
+      "birthYear": 1934,
+      "knownFor": "American painter and print maker (1934–2018)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Irving_Petlin"
     },
     "photo": {
       "status": "live",
-      "title": "File:Common tree snake (Dendrelaphis punctulatus) Daintree 4.jpg",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Common_tree_snake_%28Dendrelaphis_punctulatus%29_Daintree_4.jpg/960px-Common_tree_snake_%28Dendrelaphis_punctulatus%29_Daintree_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "caption": "Common tree snake (Dendrelaphis punctulatus), Daintree River, Daintree Rainforest, Queensland, Australia",
-      "creator": "Charles J. Sharp",
-      "credit": "Own work, from Sharp Photography, sharpphotography.co.uk",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Common_tree_snake_(Dendrelaphis_punctulatus)_Daintree_4.jpg"
+      "title": "File:Paro Taktsang, Bhutan (edited).jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Paro_Taktsang%2C_Bhutan_%28edited%29.jpg/960px-Paro_Taktsang%2C_Bhutan_%28edited%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Paro Taktsang monastery in the upper Paro valley of Bhutan. Also known as the Taktsang Palphug Monastery and the Tiger's Nest, it is located in the cliffside of a mountain, around a cave where Guru Padmasambhava meditated and practiced Vajrayana Buddhism in the early 9th century. It was built in 1692 by 4th Druk Desi Tenzin Rabgye. Today is the national day of Bhutan.",
+      "creator": "Original:  Nina R from Africa\n\nDerivative work:  UnpetitproleX",
+      "credit": "Paro Taktsang, Bhutan\n\nThis file was derived from:  Paro Taktsang, Bhutan (49694480001).jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paro_Taktsang,_Bhutan_(edited).jpg"
     },
     "culture": {
       "status": "live",
-      "year": 1811,
-      "text": "The first two in a series of four severe earthquakes occur in the vicinity of New Madrid, Missouri.",
-      "title": "1811–1812 New Madrid earthquakes",
-      "description": "Series of earthquakes during 1811–1812 impacting on Missouri, USA",
-      "sourceUrl": "https://en.wikipedia.org/wiki/1811%E2%80%931812_New_Madrid_earthquakes"
+      "year": 1989,
+      "text": "The Simpsons premieres on television with the episode \"Simpsons Roasting on an Open Fire\".",
+      "title": "The Simpsons",
+      "description": "American animated sitcom",
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Simpsons"
     }
   }
 }
