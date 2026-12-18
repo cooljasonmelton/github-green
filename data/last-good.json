@@ -2,37 +2,37 @@
   "sections": {
     "history": {
       "status": "live",
-      "year": 2005,
-      "text": "Jigme Singye Wangchuck abdicates the throne as King of Bhutan.",
-      "title": "Jigme Singye Wangchuck",
-      "description": "King of Bhutan from 1972 to 2006",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Jigme_Singye_Wangchuck"
+      "year": 1944,
+      "text": "World War II: XX Bomber Command responds to the Japanese Operation Ichi-Go offensive by dropping five hundred tons of incendiary bombs on a supply base in Hankow, China.",
+      "title": "XX Bomber Command",
+      "description": "1941-1948 United States Air Force operational command",
+      "sourceUrl": "https://en.wikipedia.org/wiki/XX_Bomber_Command"
     },
     "birthday": {
       "status": "live",
-      "name": "Irving Petlin",
-      "birthYear": 1934,
-      "knownFor": "American painter and print maker (1934–2018)",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Irving_Petlin"
+      "name": "Richard Olivier de Longueil",
+      "birthYear": 1406,
+      "knownFor": "French Roman Catholic bishop and cardinal",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Richard_Olivier_de_Longueil"
     },
     "photo": {
       "status": "live",
-      "title": "File:Paro Taktsang, Bhutan (edited).jpg",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Paro_Taktsang%2C_Bhutan_%28edited%29.jpg/960px-Paro_Taktsang%2C_Bhutan_%28edited%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "caption": "Paro Taktsang monastery in the upper Paro valley of Bhutan. Also known as the Taktsang Palphug Monastery and the Tiger's Nest, it is located in the cliffside of a mountain, around a cave where Guru Padmasambhava meditated and practiced Vajrayana Buddhism in the early 9th century. It was built in 1692 by 4th Druk Desi Tenzin Rabgye. Today is the national day of Bhutan.",
-      "creator": "Original:  Nina R from Africa\n\nDerivative work:  UnpetitproleX",
-      "credit": "Paro Taktsang, Bhutan\n\nThis file was derived from:  Paro Taktsang, Bhutan (49694480001).jpg",
-      "license": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paro_Taktsang,_Bhutan_(edited).jpg"
+      "title": "File:004 Chital in Keoladeo National Park Photo by Giles Laurent.jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/004_Chital_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg/960px-004_Chital_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Chital (Axis axis) in Keoladeo National Park, India",
+      "creator": "Giles Laurent",
+      "credit": "Own work, from gileslaurent.com",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:004_Chital_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg"
     },
     "culture": {
       "status": "live",
-      "year": 1989,
-      "text": "The Simpsons premieres on television with the episode \"Simpsons Roasting on an Open Fire\".",
-      "title": "The Simpsons",
-      "description": "American animated sitcom",
-      "sourceUrl": "https://en.wikipedia.org/wiki/The_Simpsons"
+      "year": 1972,
+      "text": "Vietnam War: President Richard Nixon announces that the United States will engage North Vietnam in Operation Linebacker II, a series of Christmas bombings, after peace talks collapsed with North Vietnam on the 13th.",
+      "title": "Vietnam War",
+      "description": "1955–1975 war in Southeast Asia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Vietnam_War"
     }
   }
 }
