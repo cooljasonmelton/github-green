@@ -35,9 +35,9 @@ Her lucid explanation made the new process less intimidating.
 — Socrates, *Plato, Apology*
 
 ### On This Day
-Antanas Smetona assumes power in Lithuania as the 1926 coup d'état is successful.
+Jigme Singye Wangchuck abdicates the throne as King of Bhutan.
 
-[Source](https://en.wikipedia.org/wiki/Antanas_Smetona)
+[Source](https://en.wikipedia.org/wiki/Jigme_Singye_Wangchuck)
 
 ### Born Today
 **Irving Petlin** (1934) — American painter and print maker (1934–2018)
