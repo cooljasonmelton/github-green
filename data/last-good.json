@@ -2,37 +2,37 @@
   "sections": {
     "history": {
       "status": "live",
-      "year": 1944,
-      "text": "World War II: XX Bomber Command responds to the Japanese Operation Ichi-Go offensive by dropping five hundred tons of incendiary bombs on a supply base in Hankow, China.",
-      "title": "XX Bomber Command",
-      "description": "1941-1948 United States Air Force operational command",
-      "sourceUrl": "https://en.wikipedia.org/wiki/XX_Bomber_Command"
+      "year": 1981,
+      "text": "Sixteen lives are lost when the Penlee lifeboat goes to the aid of the stricken coaster Union Star in heavy seas.",
+      "title": "Penlee lifeboat disaster",
+      "description": "Disaster at sea off Cornwall (1981)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Penlee_lifeboat_disaster"
     },
     "birthday": {
       "status": "live",
-      "name": "Richard Olivier de Longueil",
-      "birthYear": 1406,
-      "knownFor": "French Roman Catholic bishop and cardinal",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Richard_Olivier_de_Longueil"
+      "name": "Little Jimmy Dickens",
+      "birthYear": 1920,
+      "knownFor": "American country music singer-songwriter (1920–2015)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Little_Jimmy_Dickens"
     },
     "photo": {
       "status": "live",
-      "title": "File:004 Chital in Keoladeo National Park Photo by Giles Laurent.jpg",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/004_Chital_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg/960px-004_Chital_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "caption": "Chital (Axis axis) in Keoladeo National Park, India",
-      "creator": "Giles Laurent",
-      "credit": "Own work, from gileslaurent.com",
+      "title": "File:Watercock in Bhigwan August 2025 by Tisha Mukherjee 04.jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Watercock_in_Bhigwan_August_2025_by_Tisha_Mukherjee_04.jpg/960px-Watercock_in_Bhigwan_August_2025_by_Tisha_Mukherjee_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Watercock (Gallicrex cinerea) male in Bhigwan, Maharashtra, India",
+      "creator": "Tisha Mukherjee",
+      "credit": "Own work",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:004_Chital_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg"
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Watercock_in_Bhigwan_August_2025_by_Tisha_Mukherjee_04.jpg"
     },
     "culture": {
       "status": "live",
-      "year": 1972,
-      "text": "Vietnam War: President Richard Nixon announces that the United States will engage North Vietnam in Operation Linebacker II, a series of Christmas bombings, after peace talks collapsed with North Vietnam on the 13th.",
-      "title": "Vietnam War",
-      "description": "1955–1975 war in Southeast Asia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Vietnam_War"
+      "year": 1924,
+      "text": "German serial killer Fritz Haarmann is sentenced to death for a series of murders.",
+      "title": "Fritz Haarmann",
+      "description": "German serial killer (1879–1925)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fritz_Haarmann"
     }
   }
 }

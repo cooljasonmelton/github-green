@@ -13,42 +13,42 @@ See [automation and content-health notes](#automation-and-content-health-notes) 
 
 <!-- DAILY_CONTENT_START -->
 
-## Today — 2026-12-18
+## Today — 2026-12-19
 
 ### Photo
-![Chital (Axis axis) in Keoladeo National Park, India](https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/004_Chital_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg/960px-004_Chital_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+![Watercock (Gallicrex cinerea) male in Bhigwan, Maharashtra, India](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Watercock_in_Bhigwan_August_2025_by_Tisha_Mukherjee_04.jpg/960px-Watercock_in_Bhigwan_August_2025_by_Tisha_Mukherjee_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-*Chital (Axis axis) in Keoladeo National Park, India* — Giles Laurent. [Source](https://commons.wikimedia.org/wiki/File:004_Chital_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+*Watercock (Gallicrex cinerea) male in Bhigwan, Maharashtra, India* — Tisha Mukherjee. [Source](https://commons.wikimedia.org/wiki/File:Watercock_in_Bhigwan_August_2025_by_Tisha_Mukherjee_04.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
 
 ### Word
-**tenacious** — *adjective*
+**pragmatic** — *adjective*
 
-Tending to keep a firm hold of something; persistent.
+Dealing with problems in a practical way.
 
-The tenacious researcher checked each source twice.
+A pragmatic plan focused on the smallest useful next step.
 
 ### Quote
-> To thine own self be true.
+> I have measured out my life with coffee spoons.
 
-— William Shakespeare, *Hamlet, Act 1, Scene 3*
+— T. S. Eliot, *The Love Song of J. Alfred Prufrock*
 
 ### On This Day
-World War II: XX Bomber Command responds to the Japanese Operation Ichi-Go offensive by dropping five hundred tons of incendiary bombs on a supply base in Hankow, China.
+Sixteen lives are lost when the Penlee lifeboat goes to the aid of the stricken coaster Union Star in heavy seas.
 
-[Source](https://en.wikipedia.org/wiki/XX_Bomber_Command)
+[Source](https://en.wikipedia.org/wiki/Penlee_lifeboat_disaster)
 
 ### Born Today
-**Richard Olivier de Longueil** (1406) — French Roman Catholic bishop and cardinal
+**Little Jimmy Dickens** (1920) — American country music singer-songwriter (1920–2015)
 
-[Source](https://en.wikipedia.org/wiki/Richard_Olivier_de_Longueil)
+[Source](https://en.wikipedia.org/wiki/Little_Jimmy_Dickens)
 
 ### Pop Culture
-Vietnam War: President Richard Nixon announces that the United States will engage North Vietnam in Operation Linebacker II, a series of Christmas bombings, after peace talks collapsed with North Vietnam on the 13th.
+German serial killer Fritz Haarmann is sentenced to death for a series of murders.
 
-[Source](https://en.wikipedia.org/wiki/Vietnam_War)
+[Source](https://en.wikipedia.org/wiki/Fritz_Haarmann)
 
 ### Miscellaneous
-**animals:** Octopuses have three hearts.
+**science:** Light from the Sun reaches Earth in about eight minutes and twenty seconds.
 
 <!-- DAILY_CONTENT_END -->
 
