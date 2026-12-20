@@ -2,37 +2,37 @@
   "sections": {
     "history": {
       "status": "live",
-      "year": 1981,
-      "text": "Sixteen lives are lost when the Penlee lifeboat goes to the aid of the stricken coaster Union Star in heavy seas.",
-      "title": "Penlee lifeboat disaster",
-      "description": "Disaster at sea off Cornwall (1981)",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Penlee_lifeboat_disaster"
+      "year": 1995,
+      "text": "American Airlines Flight 965, a Boeing 757, crashes into a mountain 50 km north of Cali, Colombia, killing 159 of the 163 people on board.",
+      "title": "American Airlines Flight 965",
+      "description": "1995 aviation accident in Colombia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/American_Airlines_Flight_965"
     },
     "birthday": {
       "status": "live",
-      "name": "Little Jimmy Dickens",
-      "birthYear": 1920,
-      "knownFor": "American country music singer-songwriter (1920–2015)",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Little_Jimmy_Dickens"
+      "name": "Yitzhak Baer",
+      "birthYear": 1888,
+      "knownFor": "German-Israeli historian (1888–1980)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Yitzhak_Baer"
     },
     "photo": {
       "status": "live",
-      "title": "File:Watercock in Bhigwan August 2025 by Tisha Mukherjee 04.jpg",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Watercock_in_Bhigwan_August_2025_by_Tisha_Mukherjee_04.jpg/960px-Watercock_in_Bhigwan_August_2025_by_Tisha_Mukherjee_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "caption": "Watercock (Gallicrex cinerea) male in Bhigwan, Maharashtra, India",
-      "creator": "Tisha Mukherjee",
+      "title": "File:Fanal (Madeira, Portugal), Lorbeerwald -- 2025 -- 1532.jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Fanal_%28Madeira%2C_Portugal%29%2C_Lorbeerwald_--_2025_--_1532.jpg/960px-Fanal_%28Madeira%2C_Portugal%29%2C_Lorbeerwald_--_2025_--_1532.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Laurel trees (Ocotea foetens) in the laurel forest “Fanal”, Madeira, Portugal",
+      "creator": "Dietmar Rabich",
       "credit": "Own work",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Watercock_in_Bhigwan_August_2025_by_Tisha_Mukherjee_04.jpg"
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fanal_(Madeira,_Portugal),_Lorbeerwald_--_2025_--_1532.jpg"
     },
     "culture": {
       "status": "live",
-      "year": 1924,
-      "text": "German serial killer Fritz Haarmann is sentenced to death for a series of murders.",
-      "title": "Fritz Haarmann",
-      "description": "German serial killer (1879–1925)",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Fritz_Haarmann"
+      "year": 1940,
+      "text": "Captain America Comics #1, containing the first appearance of the superhero Captain America, is published.",
+      "title": "Captain America Comics",
+      "description": "Comic book series (1941–1949, 1954)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Captain_America_Comics"
     }
   }
 }

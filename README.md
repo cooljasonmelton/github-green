@@ -13,42 +13,42 @@ See [automation and content-health notes](#automation-and-content-health-notes) 
 
 <!-- DAILY_CONTENT_START -->
 
-## Today — 2026-12-19
+## Today — 2026-12-20
 
 ### Photo
-![Watercock (Gallicrex cinerea) male in Bhigwan, Maharashtra, India](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Watercock_in_Bhigwan_August_2025_by_Tisha_Mukherjee_04.jpg/960px-Watercock_in_Bhigwan_August_2025_by_Tisha_Mukherjee_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+![Laurel trees (Ocotea foetens) in the laurel forest “Fanal”, Madeira, Portugal](https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Fanal_%28Madeira%2C_Portugal%29%2C_Lorbeerwald_--_2025_--_1532.jpg/960px-Fanal_%28Madeira%2C_Portugal%29%2C_Lorbeerwald_--_2025_--_1532.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-*Watercock (Gallicrex cinerea) male in Bhigwan, Maharashtra, India* — Tisha Mukherjee. [Source](https://commons.wikimedia.org/wiki/File:Watercock_in_Bhigwan_August_2025_by_Tisha_Mukherjee_04.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+*Laurel trees (Ocotea foetens) in the laurel forest “Fanal”, Madeira, Portugal* — Dietmar Rabich. [Source](https://commons.wikimedia.org/wiki/File:Fanal_(Madeira,_Portugal),_Lorbeerwald_--_2025_--_1532.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
 
 ### Word
-**pragmatic** — *adjective*
+**serendipity** — *noun*
 
-Dealing with problems in a practical way.
+The occurrence of a fortunate discovery by chance.
 
-A pragmatic plan focused on the smallest useful next step.
+Finding the note in the old book was pure serendipity.
 
 ### Quote
-> I have measured out my life with coffee spoons.
+> Hope is the thing with feathers.
 
-— T. S. Eliot, *The Love Song of J. Alfred Prufrock*
+— Emily Dickinson, *"Hope" is the thing with feathers*
 
 ### On This Day
-Sixteen lives are lost when the Penlee lifeboat goes to the aid of the stricken coaster Union Star in heavy seas.
+American Airlines Flight 965, a Boeing 757, crashes into a mountain 50 km north of Cali, Colombia, killing 159 of the 163 people on board.
 
-[Source](https://en.wikipedia.org/wiki/Penlee_lifeboat_disaster)
+[Source](https://en.wikipedia.org/wiki/American_Airlines_Flight_965)
 
 ### Born Today
-**Little Jimmy Dickens** (1920) — American country music singer-songwriter (1920–2015)
+**Yitzhak Baer** (1888) — German-Israeli historian (1888–1980)
 
-[Source](https://en.wikipedia.org/wiki/Little_Jimmy_Dickens)
+[Source](https://en.wikipedia.org/wiki/Yitzhak_Baer)
 
 ### Pop Culture
-German serial killer Fritz Haarmann is sentenced to death for a series of murders.
+Captain America Comics #1, containing the first appearance of the superhero Captain America, is published.
 
-[Source](https://en.wikipedia.org/wiki/Fritz_Haarmann)
+[Source](https://en.wikipedia.org/wiki/Captain_America_Comics)
 
 ### Miscellaneous
-**science:** Light from the Sun reaches Earth in about eight minutes and twenty seconds.
+**geography:** Africa is the only continent that extends into all four hemispheres.
 
 <!-- DAILY_CONTENT_END -->
 
