@@ -2,37 +2,37 @@
   "sections": {
     "history": {
       "status": "live",
-      "year": 1995,
-      "text": "American Airlines Flight 965, a Boeing 757, crashes into a mountain 50 km north of Cali, Colombia, killing 159 of the 163 people on board.",
-      "title": "American Airlines Flight 965",
-      "description": "1995 aviation accident in Colombia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/American_Airlines_Flight_965"
+      "year": 1907,
+      "text": "The Chilean Army commits a massacre of at least 2,000 striking saltpeter miners in Iquique, Chile.",
+      "title": "Chilean Army",
+      "description": "Land-based arm of the Chilean armed forces",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Chilean_Army"
     },
     "birthday": {
       "status": "live",
-      "name": "Yitzhak Baer",
-      "birthYear": 1888,
-      "knownFor": "German-Israeli historian (1888–1980)",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Yitzhak_Baer"
+      "name": "Phil Donahue",
+      "birthYear": 1935,
+      "knownFor": "American talk show host (1935–2024)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Phil_Donahue"
     },
     "photo": {
       "status": "live",
-      "title": "File:Fanal (Madeira, Portugal), Lorbeerwald -- 2025 -- 1532.jpg",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Fanal_%28Madeira%2C_Portugal%29%2C_Lorbeerwald_--_2025_--_1532.jpg/960px-Fanal_%28Madeira%2C_Portugal%29%2C_Lorbeerwald_--_2025_--_1532.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "caption": "Ocotea foetens trees in the mist at Fanal, on the island of Madeira, Portugal.",
-      "creator": "Dietmar Rabich",
+      "title": "File:Château de Brissac - Sud Est.jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Ch%C3%A2teau_de_Brissac_-_Sud_Est.jpg/960px-Ch%C3%A2teau_de_Brissac_-_Sud_Est.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Château de Brissac seen from the southeast, Brissac-Quincé, Maine-et-Loire, France",
+      "creator": "JackyM59",
       "credit": "Own work",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fanal_(Madeira,_Portugal),_Lorbeerwald_--_2025_--_1532.jpg"
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Brissac_-_Sud_Est.jpg"
     },
     "culture": {
       "status": "live",
-      "year": 1940,
-      "text": "Captain America Comics #1, containing the first appearance of the superhero Captain America, is published.",
-      "title": "Captain America Comics",
-      "description": "Comic book series (1941–1949, 1954)",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Captain_America_Comics"
+      "year": 1934,
+      "text": "Lieutenant Kijé, one of Sergei Prokofiev's best-known works, premiered.",
+      "title": "Lieutenant Kijé (Prokofiev)",
+      "description": "1934 film music and orchestral suite",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Lieutenant_Kij%C3%A9_(Prokofiev)"
     }
   }
 }

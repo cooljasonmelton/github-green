@@ -13,42 +13,42 @@ See [automation and content-health notes](#automation-and-content-health-notes) 
 
 <!-- DAILY_CONTENT_START -->
 
-## Today — 2026-12-20
+## Today — 2026-12-21
 
 ### Photo
-![Ocotea foetens trees in the mist at Fanal, on the island of Madeira, Portugal.](https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Fanal_%28Madeira%2C_Portugal%29%2C_Lorbeerwald_--_2025_--_1532.jpg/960px-Fanal_%28Madeira%2C_Portugal%29%2C_Lorbeerwald_--_2025_--_1532.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+![Château de Brissac seen from the southeast, Brissac-Quincé, Maine-et-Loire, France](https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Ch%C3%A2teau_de_Brissac_-_Sud_Est.jpg/960px-Ch%C3%A2teau_de_Brissac_-_Sud_Est.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-*Ocotea foetens trees in the mist at Fanal, on the island of Madeira, Portugal.* — Dietmar Rabich. [Source](https://commons.wikimedia.org/wiki/File:Fanal_(Madeira,_Portugal),_Lorbeerwald_--_2025_--_1532.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+*Château de Brissac seen from the southeast, Brissac-Quincé, Maine-et-Loire, France* — JackyM59. [Source](https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Brissac_-_Sud_Est.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
 
 ### Word
-**serendipity** — *noun*
+**meticulous** — *adjective*
 
-The occurrence of a fortunate discovery by chance.
+Showing great attention to detail.
 
-Finding the note in the old book was pure serendipity.
+The meticulous inventory made the handoff straightforward.
 
 ### Quote
-> Hope is the thing with feathers.
+> Not all those who wander are lost.
 
-— Emily Dickinson, *"Hope" is the thing with feathers*
+— J. R. R. Tolkien, *The Fellowship of the Ring*
 
 ### On This Day
-American Airlines Flight 965, a Boeing 757, crashes into a mountain 50 km north of Cali, Colombia, killing 159 of the 163 people on board.
+The Chilean Army commits a massacre of at least 2,000 striking saltpeter miners in Iquique, Chile.
 
-[Source](https://en.wikipedia.org/wiki/American_Airlines_Flight_965)
+[Source](https://en.wikipedia.org/wiki/Chilean_Army)
 
 ### Born Today
-**Yitzhak Baer** (1888) — German-Israeli historian (1888–1980)
+**Phil Donahue** (1935) — American talk show host (1935–2024)
 
-[Source](https://en.wikipedia.org/wiki/Yitzhak_Baer)
+[Source](https://en.wikipedia.org/wiki/Phil_Donahue)
 
 ### Pop Culture
-Captain America Comics #1, containing the first appearance of the superhero Captain America, is published.
+Lieutenant Kijé, one of Sergei Prokofiev's best-known works, premiered.
 
-[Source](https://en.wikipedia.org/wiki/Captain_America_Comics)
+[Source](https://en.wikipedia.org/wiki/Lieutenant_Kij%C3%A9_(Prokofiev))
 
 ### Miscellaneous
-**geography:** Africa is the only continent that extends into all four hemispheres.
+**technology:** The first computer bug was a moth found in a relay of the Harvard Mark II.
 
 <!-- DAILY_CONTENT_END -->
 
