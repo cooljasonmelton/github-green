@@ -13,42 +13,42 @@ See [automation and content-health notes](#automation-and-content-health-notes) 
 
 <!-- DAILY_CONTENT_START -->
 
-## Today — 2026-12-21
+## Today — 2026-12-22
 
 ### Photo
-![Château de Brissac seen from the southeast, Brissac-Quincé, Maine-et-Loire, France](https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Ch%C3%A2teau_de_Brissac_-_Sud_Est.jpg/960px-Ch%C3%A2teau_de_Brissac_-_Sud_Est.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+![Street light (1909) designed by architect Pere Falqués i Urpí, Gaudí avenue - Barcelona](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Barcelona_-_Farola_Avenida_Gaudi.jpg/960px-Barcelona_-_Farola_Avenida_Gaudi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-*Château de Brissac seen from the southeast, Brissac-Quincé, Maine-et-Loire, France* — JackyM59. [Source](https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Brissac_-_Sud_Est.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+*Street light (1909) designed by architect Pere Falqués i Urpí, Gaudí avenue - Barcelona* — Selbymay. [Source](https://commons.wikimedia.org/wiki/File:Barcelona_-_Farola_Avenida_Gaudi.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
 
 ### Word
-**meticulous** — *adjective*
+**resilient** — *adjective*
 
-Showing great attention to detail.
+Able to recover quickly from difficulty or change.
 
-The meticulous inventory made the handoff straightforward.
+The resilient process continued after one input failed.
 
 ### Quote
-> Not all those who wander are lost.
+> There is no charm equal to tenderness of heart.
 
-— J. R. R. Tolkien, *The Fellowship of the Ring*
+— Jane Austen, *Emma*
 
 ### On This Day
-The Chilean Army commits a massacre of at least 2,000 striking saltpeter miners in Iquique, Chile.
+The repeal of the Don't ask, don't tell policy, the 17-year-old policy banning homosexuals serving openly in the United States military, is signed into law by President Barack Obama.
 
-[Source](https://en.wikipedia.org/wiki/Chilean_Army)
+[Source](https://en.wikipedia.org/wiki/Don't_Ask%2C_Don't_Tell_Repeal_Act_of_2010)
 
 ### Born Today
-**Phil Donahue** (1935) — American talk show host (1935–2024)
+**Basshunter** (1984) — Swedish singer, record producer and DJ (born 1984)
 
-[Source](https://en.wikipedia.org/wiki/Phil_Donahue)
+[Source](https://en.wikipedia.org/wiki/Basshunter)
 
 ### Pop Culture
-Lieutenant Kijé, one of Sergei Prokofiev's best-known works, premiered.
+Ludwig van Beethoven conducts and performs in concert at the Theater an der Wien, Vienna, with the premiere of his Fifth Symphony, Sixth Symphony, Fourth Piano Concerto and Choral Fantasy.
 
-[Source](https://en.wikipedia.org/wiki/Lieutenant_Kij%C3%A9_(Prokofiev))
+[Source](https://en.wikipedia.org/wiki/Ludwig_van_Beethoven)
 
 ### Miscellaneous
-**technology:** The first computer bug was a moth found in a relay of the Harvard Mark II.
+**art:** The Louvre began as a medieval fortress before becoming a museum.
 
 <!-- DAILY_CONTENT_END -->
 

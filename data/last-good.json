@@ -2,37 +2,37 @@
   "sections": {
     "history": {
       "status": "live",
-      "year": 1907,
-      "text": "The Chilean Army commits a massacre of at least 2,000 striking saltpeter miners in Iquique, Chile.",
-      "title": "Chilean Army",
-      "description": "Land-based arm of the Chilean armed forces",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Chilean_Army"
+      "year": 2010,
+      "text": "The repeal of the Don't ask, don't tell policy, the 17-year-old policy banning homosexuals serving openly in the United States military, is signed into law by President Barack Obama.",
+      "title": "Don't Ask, Don't Tell Repeal Act of 2010",
+      "description": "US federal law ending military LGBTQ policy",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Don't_Ask%2C_Don't_Tell_Repeal_Act_of_2010"
     },
     "birthday": {
       "status": "live",
-      "name": "Phil Donahue",
-      "birthYear": 1935,
-      "knownFor": "American talk show host (1935–2024)",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Phil_Donahue"
+      "name": "Basshunter",
+      "birthYear": 1984,
+      "knownFor": "Swedish singer, record producer and DJ (born 1984)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Basshunter"
     },
     "photo": {
       "status": "live",
-      "title": "File:Château de Brissac - Sud Est.jpg",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Ch%C3%A2teau_de_Brissac_-_Sud_Est.jpg/960px-Ch%C3%A2teau_de_Brissac_-_Sud_Est.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "caption": "Château de Brissac seen from the southeast, Brissac-Quincé, Maine-et-Loire, France",
-      "creator": "JackyM59",
+      "title": "File:Barcelona - Farola Avenida Gaudi.jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Barcelona_-_Farola_Avenida_Gaudi.jpg/960px-Barcelona_-_Farola_Avenida_Gaudi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Street light (1909) designed by architect Pere Falqués i Urpí, Gaudí avenue - Barcelona",
+      "creator": "Selbymay",
       "credit": "Own work",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Brissac_-_Sud_Est.jpg"
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Barcelona_-_Farola_Avenida_Gaudi.jpg"
     },
     "culture": {
       "status": "live",
-      "year": 1934,
-      "text": "Lieutenant Kijé, one of Sergei Prokofiev's best-known works, premiered.",
-      "title": "Lieutenant Kijé (Prokofiev)",
-      "description": "1934 film music and orchestral suite",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Lieutenant_Kij%C3%A9_(Prokofiev)"
+      "year": 1808,
+      "text": "Ludwig van Beethoven conducts and performs in concert at the Theater an der Wien, Vienna, with the premiere of his Fifth Symphony, Sixth Symphony, Fourth Piano Concerto and Choral Fantasy.",
+      "title": "Ludwig van Beethoven",
+      "description": "German composer (1770–1827)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ludwig_van_Beethoven"
     }
   }
 }
