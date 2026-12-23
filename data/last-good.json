@@ -2,37 +2,37 @@
   "sections": {
     "history": {
       "status": "live",
-      "year": 2010,
-      "text": "The repeal of the Don't ask, don't tell policy, the 17-year-old policy banning homosexuals serving openly in the United States military, is signed into law by President Barack Obama.",
-      "title": "Don't Ask, Don't Tell Repeal Act of 2010",
-      "description": "US federal law ending military LGBTQ policy",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Don't_Ask%2C_Don't_Tell_Repeal_Act_of_2010"
+      "year": 1815,
+      "text": "The novel Emma by Jane Austen is first published.",
+      "title": "Emma (novel)",
+      "description": "1816 novel by Jane Austen",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Emma_(novel)"
     },
     "birthday": {
       "status": "live",
-      "name": "Basshunter",
-      "birthYear": 1984,
-      "knownFor": "Swedish singer, record producer and DJ (born 1984)",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Basshunter"
+      "name": "Agnes Milowka",
+      "birthYear": 1981,
+      "knownFor": "Australian cave diver",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Agnes_Milowka"
     },
     "photo": {
       "status": "live",
-      "title": "File:Barcelona - Farola Avenida Gaudi.jpg",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Barcelona_-_Farola_Avenida_Gaudi.jpg/960px-Barcelona_-_Farola_Avenida_Gaudi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "caption": "Street light (1909) designed by architect Pere Falqués i Urpí, Gaudí avenue - Barcelona",
-      "creator": "Selbymay",
+      "title": "File:Amaryllis (Hippeastrum) 18-01-2025. (actm.) 04.jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Amaryllis_%28Hippeastrum%29_18-01-2025._%28actm.%29_04.jpg/960px-Amaryllis_%28Hippeastrum%29_18-01-2025._%28actm.%29_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Hippeastrum houseplant. The delicate beauty of the flower buds. Focus stack of 14 photos.",
+      "creator": "Agnes Monkelbaan",
       "credit": "Own work",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Barcelona_-_Farola_Avenida_Gaudi.jpg"
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amaryllis_(Hippeastrum)_18-01-2025._(actm.)_04.jpg"
     },
     "culture": {
       "status": "live",
-      "year": 1808,
-      "text": "Ludwig van Beethoven conducts and performs in concert at the Theater an der Wien, Vienna, with the premiere of his Fifth Symphony, Sixth Symphony, Fourth Piano Concerto and Choral Fantasy.",
-      "title": "Ludwig van Beethoven",
-      "description": "German composer (1770–1827)",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Ludwig_van_Beethoven"
+      "year": 1955,
+      "text": "The first film adaptation of Väinö Linna's novel The Unknown Soldier, directed by Edvin Laine, premieres.",
+      "title": "The Unknown Soldier (1955 film)",
+      "description": "1955 film by Edvin Laine",
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Unknown_Soldier_(1955_film)"
     }
   }
 }

@@ -13,42 +13,42 @@ See [automation and content-health notes](#automation-and-content-health-notes) 
 
 <!-- DAILY_CONTENT_START -->
 
-## Today — 2026-12-22
+## Today — 2026-12-23
 
 ### Photo
-![Street light (1909) designed by architect Pere Falqués i Urpí, Gaudí avenue - Barcelona](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Barcelona_-_Farola_Avenida_Gaudi.jpg/960px-Barcelona_-_Farola_Avenida_Gaudi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+![Hippeastrum houseplant. The delicate beauty of the flower buds. Focus stack of 14 photos.](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Amaryllis_%28Hippeastrum%29_18-01-2025._%28actm.%29_04.jpg/960px-Amaryllis_%28Hippeastrum%29_18-01-2025._%28actm.%29_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-*Street light (1909) designed by architect Pere Falqués i Urpí, Gaudí avenue - Barcelona* — Selbymay. [Source](https://commons.wikimedia.org/wiki/File:Barcelona_-_Farola_Avenida_Gaudi.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+*Hippeastrum houseplant. The delicate beauty of the flower buds. Focus stack of 14 photos.* — Agnes Monkelbaan. [Source](https://commons.wikimedia.org/wiki/File:Amaryllis_(Hippeastrum)_18-01-2025._(actm.)_04.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
 
 ### Word
-**resilient** — *adjective*
+**curious** — *adjective*
 
-Able to recover quickly from difficulty or change.
+Eager to know or learn something.
 
-The resilient process continued after one input failed.
+A curious question often reveals the useful edge case.
 
 ### Quote
-> There is no charm equal to tenderness of heart.
+> All that we see or seem is but a dream within a dream.
 
-— Jane Austen, *Emma*
+— Edgar Allan Poe, *A Dream Within a Dream*
 
 ### On This Day
-The repeal of the Don't ask, don't tell policy, the 17-year-old policy banning homosexuals serving openly in the United States military, is signed into law by President Barack Obama.
+The novel Emma by Jane Austen is first published.
 
-[Source](https://en.wikipedia.org/wiki/Don't_Ask%2C_Don't_Tell_Repeal_Act_of_2010)
+[Source](https://en.wikipedia.org/wiki/Emma_(novel))
 
 ### Born Today
-**Basshunter** (1984) — Swedish singer, record producer and DJ (born 1984)
+**Agnes Milowka** (1981) — Australian cave diver
 
-[Source](https://en.wikipedia.org/wiki/Basshunter)
+[Source](https://en.wikipedia.org/wiki/Agnes_Milowka)
 
 ### Pop Culture
-Ludwig van Beethoven conducts and performs in concert at the Theater an der Wien, Vienna, with the premiere of his Fifth Symphony, Sixth Symphony, Fourth Piano Concerto and Choral Fantasy.
+The first film adaptation of Väinö Linna's novel The Unknown Soldier, directed by Edvin Laine, premieres.
 
-[Source](https://en.wikipedia.org/wiki/Ludwig_van_Beethoven)
+[Source](https://en.wikipedia.org/wiki/The_Unknown_Soldier_(1955_film))
 
 ### Miscellaneous
-**art:** The Louvre began as a medieval fortress before becoming a museum.
+**literature:** The Gutenberg Bible was printed in Mainz around 1455.
 
 <!-- DAILY_CONTENT_END -->
 
