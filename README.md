@@ -13,42 +13,42 @@ See [automation and content-health notes](#automation-and-content-health-notes) 
 
 <!-- DAILY_CONTENT_START -->
 
-## Today — 2026-12-23
+## Today — 2026-12-24
 
 ### Photo
-![Hippeastrum houseplant. The delicate beauty of the flower buds. Focus stack of 14 photos.](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Amaryllis_%28Hippeastrum%29_18-01-2025._%28actm.%29_04.jpg/960px-Amaryllis_%28Hippeastrum%29_18-01-2025._%28actm.%29_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+![The Broderie Room at the Phipps Conservatory and Botanical Gardens during the winter flower show of 2015](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Phipps_Conservatory_winter_2015_Broderie_Room.jpg/960px-Phipps_Conservatory_winter_2015_Broderie_Room.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-*Hippeastrum houseplant. The delicate beauty of the flower buds. Focus stack of 14 photos.* — Agnes Monkelbaan. [Source](https://commons.wikimedia.org/wiki/File:Amaryllis_(Hippeastrum)_18-01-2025._(actm.)_04.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+*The Broderie Room at the Phipps Conservatory and Botanical Gardens during the winter flower show of 2015* — Dllu. [Source](https://commons.wikimedia.org/wiki/File:Phipps_Conservatory_winter_2015_Broderie_Room.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
 
 ### Word
-**curious** — *adjective*
+**lucid** — *adjective*
 
-Eager to know or learn something.
+Expressed clearly and easy to understand.
 
-A curious question often reveals the useful edge case.
+Her lucid explanation made the new process less intimidating.
 
 ### Quote
-> All that we see or seem is but a dream within a dream.
+> The unexamined life is not worth living.
 
-— Edgar Allan Poe, *A Dream Within a Dream*
+— Socrates, *Plato, Apology*
 
 ### On This Day
-The novel Emma by Jane Austen is first published.
+World War II: Benghazi is conquered by the British Eighth Army.
 
-[Source](https://en.wikipedia.org/wiki/Emma_(novel))
+[Source](https://en.wikipedia.org/wiki/Benghazi)
 
 ### Born Today
-**Agnes Milowka** (1981) — Australian cave diver
+**Jeff Sessions** (1946) — American politician and attorney (born 1946)
 
-[Source](https://en.wikipedia.org/wiki/Agnes_Milowka)
+[Source](https://en.wikipedia.org/wiki/Jeff_Sessions)
 
 ### Pop Culture
-The first film adaptation of Väinö Linna's novel The Unknown Soldier, directed by Edvin Laine, premieres.
+The Lord's Resistance Army, a Ugandan rebel group, begins a series of attacks against civilians in the Democratic Republic of the Congo, massacring more than 400.
 
-[Source](https://en.wikipedia.org/wiki/The_Unknown_Soldier_(1955_film))
+[Source](https://en.wikipedia.org/wiki/Lord's_Resistance_Army)
 
 ### Miscellaneous
-**literature:** The Gutenberg Bible was printed in Mainz around 1455.
+**space:** A day on Venus lasts longer than a Venusian year.
 
 <!-- DAILY_CONTENT_END -->
 

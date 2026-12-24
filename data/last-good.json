@@ -2,37 +2,37 @@
   "sections": {
     "history": {
       "status": "live",
-      "year": 1815,
-      "text": "The novel Emma by Jane Austen is first published.",
-      "title": "Emma (novel)",
-      "description": "1816 novel by Jane Austen",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Emma_(novel)"
+      "year": 1941,
+      "text": "World War II: Benghazi is conquered by the British Eighth Army.",
+      "title": "Benghazi",
+      "description": "City in Cyrenaica, Libya",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Benghazi"
     },
     "birthday": {
       "status": "live",
-      "name": "Agnes Milowka",
-      "birthYear": 1981,
-      "knownFor": "Australian cave diver",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Agnes_Milowka"
+      "name": "Jeff Sessions",
+      "birthYear": 1946,
+      "knownFor": "American politician and attorney (born 1946)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Jeff_Sessions"
     },
     "photo": {
       "status": "live",
-      "title": "File:Amaryllis (Hippeastrum) 18-01-2025. (actm.) 04.jpg",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Amaryllis_%28Hippeastrum%29_18-01-2025._%28actm.%29_04.jpg/960px-Amaryllis_%28Hippeastrum%29_18-01-2025._%28actm.%29_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "caption": "Hippeastrum houseplant. The delicate beauty of the flower buds. Focus stack of 14 photos.",
-      "creator": "Agnes Monkelbaan",
+      "title": "File:Phipps Conservatory winter 2015 Broderie Room.jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Phipps_Conservatory_winter_2015_Broderie_Room.jpg/960px-Phipps_Conservatory_winter_2015_Broderie_Room.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "The Broderie Room at the Phipps Conservatory and Botanical Gardens during the winter flower show of 2015",
+      "creator": "Dllu",
       "credit": "Own work",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amaryllis_(Hippeastrum)_18-01-2025._(actm.)_04.jpg"
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phipps_Conservatory_winter_2015_Broderie_Room.jpg"
     },
     "culture": {
       "status": "live",
-      "year": 1955,
-      "text": "The first film adaptation of Väinö Linna's novel The Unknown Soldier, directed by Edvin Laine, premieres.",
-      "title": "The Unknown Soldier (1955 film)",
-      "description": "1955 film by Edvin Laine",
-      "sourceUrl": "https://en.wikipedia.org/wiki/The_Unknown_Soldier_(1955_film)"
+      "year": 2008,
+      "text": "The Lord's Resistance Army, a Ugandan rebel group, begins a series of attacks against civilians in the Democratic Republic of the Congo, massacring more than 400.",
+      "title": "Lord's Resistance Army",
+      "description": "Christian extremist organization in Africa",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Lord's_Resistance_Army"
     }
   }
 }
