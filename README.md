@@ -13,42 +13,42 @@ See [automation and content-health notes](#automation-and-content-health-notes) 
 
 <!-- DAILY_CONTENT_START -->
 
-## Today — 2026-12-24
+## Today — 2026-12-25
 
 ### Photo
-![The Broderie Room at the Phipps Conservatory and Botanical Gardens during the winter flower show of 2015](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Phipps_Conservatory_winter_2015_Broderie_Room.jpg/960px-Phipps_Conservatory_winter_2015_Broderie_Room.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+![The studio of F.X. Zettler created this stained-glass window depicting the Adoration of the Shepherds. It is installed in a Springboro, Ohio church building. Today is Christmas.](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Saint_Mary_of_the_Assumption_Parish_%28Springboro%2C_Ohio%29_-_stained-glass%2C_Adoration_by_the_Shepherds_detail_2.jpg/960px-Saint_Mary_of_the_Assumption_Parish_%28Springboro%2C_Ohio%29_-_stained-glass%2C_Adoration_by_the_Shepherds_detail_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-*The Broderie Room at the Phipps Conservatory and Botanical Gardens during the winter flower show of 2015* — Dllu. [Source](https://commons.wikimedia.org/wiki/File:Phipps_Conservatory_winter_2015_Broderie_Room.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+*The studio of F.X. Zettler created this stained-glass window depicting the Adoration of the Shepherds. It is installed in a Springboro, Ohio church building. Today is Christmas.* — Nheyob. [Source](https://commons.wikimedia.org/wiki/File:Saint_Mary_of_the_Assumption_Parish_(Springboro,_Ohio)_-_stained-glass,_Adoration_by_the_Shepherds_detail_2.jpg) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)
 
 ### Word
-**lucid** — *adjective*
+**tenacious** — *adjective*
 
-Expressed clearly and easy to understand.
+Tending to keep a firm hold of something; persistent.
 
-Her lucid explanation made the new process less intimidating.
+The tenacious researcher checked each source twice.
 
 ### Quote
-> The unexamined life is not worth living.
+> To thine own self be true.
 
-— Socrates, *Plato, Apology*
+— William Shakespeare, *Hamlet, Act 1, Scene 3*
 
 ### On This Day
-World War II: Benghazi is conquered by the British Eighth Army.
+A Russian Defence Ministry Tupolev Tu-154 carrying members of the Alexandrov Ensemble crashes into the Black Sea shortly after takeoff, killing all 92 people on board.
 
-[Source](https://en.wikipedia.org/wiki/Benghazi)
+[Source](https://en.wikipedia.org/wiki/Ministry_of_Defence_(Russia))
 
 ### Born Today
-**Jeff Sessions** (1946) — American politician and attorney (born 1946)
+**Ghislaine Maxwell** (1961) — British socialite and child sex trafficker (born 1961)
 
-[Source](https://en.wikipedia.org/wiki/Jeff_Sessions)
+[Source](https://en.wikipedia.org/wiki/Ghislaine_Maxwell)
 
 ### Pop Culture
-The Lord's Resistance Army, a Ugandan rebel group, begins a series of attacks against civilians in the Democratic Republic of the Congo, massacring more than 400.
+World War I: A series of unofficial truces occur across the Western Front to celebrate Christmas.
 
-[Source](https://en.wikipedia.org/wiki/Lord's_Resistance_Army)
+[Source](https://en.wikipedia.org/wiki/World_War_I)
 
 ### Miscellaneous
-**space:** A day on Venus lasts longer than a Venusian year.
+**animals:** Octopuses have three hearts.
 
 <!-- DAILY_CONTENT_END -->
 

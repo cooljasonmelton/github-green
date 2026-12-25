@@ -2,37 +2,37 @@
   "sections": {
     "history": {
       "status": "live",
-      "year": 1941,
-      "text": "World War II: Benghazi is conquered by the British Eighth Army.",
-      "title": "Benghazi",
-      "description": "City in Cyrenaica, Libya",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Benghazi"
+      "year": 2016,
+      "text": "A Russian Defence Ministry Tupolev Tu-154 carrying members of the Alexandrov Ensemble crashes into the Black Sea shortly after takeoff, killing all 92 people on board.",
+      "title": "Ministry of Defence (Russia)",
+      "description": "Government ministry of Russia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ministry_of_Defence_(Russia)"
     },
     "birthday": {
       "status": "live",
-      "name": "Jeff Sessions",
-      "birthYear": 1946,
-      "knownFor": "American politician and attorney (born 1946)",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Jeff_Sessions"
+      "name": "Ghislaine Maxwell",
+      "birthYear": 1961,
+      "knownFor": "British socialite and child sex trafficker (born 1961)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ghislaine_Maxwell"
     },
     "photo": {
       "status": "live",
-      "title": "File:Phipps Conservatory winter 2015 Broderie Room.jpg",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Phipps_Conservatory_winter_2015_Broderie_Room.jpg/960px-Phipps_Conservatory_winter_2015_Broderie_Room.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "caption": "The Broderie Room at the Phipps Conservatory and Botanical Gardens during the winter flower show of 2015",
-      "creator": "Dllu",
+      "title": "File:Saint Mary of the Assumption Parish (Springboro, Ohio) - stained-glass, Adoration by the Shepherds detail 2.jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Saint_Mary_of_the_Assumption_Parish_%28Springboro%2C_Ohio%29_-_stained-glass%2C_Adoration_by_the_Shepherds_detail_2.jpg/960px-Saint_Mary_of_the_Assumption_Parish_%28Springboro%2C_Ohio%29_-_stained-glass%2C_Adoration_by_the_Shepherds_detail_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "The studio of F.X. Zettler created this stained-glass window depicting the Adoration of the Shepherds. It is installed in a Springboro, Ohio church building. Today is Christmas.",
+      "creator": "Nheyob",
       "credit": "Own work",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phipps_Conservatory_winter_2015_Broderie_Room.jpg"
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saint_Mary_of_the_Assumption_Parish_(Springboro,_Ohio)_-_stained-glass,_Adoration_by_the_Shepherds_detail_2.jpg"
     },
     "culture": {
       "status": "live",
-      "year": 2008,
-      "text": "The Lord's Resistance Army, a Ugandan rebel group, begins a series of attacks against civilians in the Democratic Republic of the Congo, massacring more than 400.",
-      "title": "Lord's Resistance Army",
-      "description": "Christian extremist organization in Africa",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Lord's_Resistance_Army"
+      "year": 1914,
+      "text": "World War I: A series of unofficial truces occur across the Western Front to celebrate Christmas.",
+      "title": "World War I",
+      "description": "Global conflict from 1914 to 1918",
+      "sourceUrl": "https://en.wikipedia.org/wiki/World_War_I"
     }
   }
 }
