@@ -13,42 +13,42 @@ See [automation and content-health notes](#automation-and-content-health-notes) 
 
 <!-- DAILY_CONTENT_START -->
 
-## Today — 2026-12-25
+## Today — 2026-12-26
 
 ### Photo
-![The studio of F.X. Zettler created this stained-glass window depicting the Adoration of the Shepherds. It is installed in a Springboro, Ohio church building. Today is Christmas.](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Saint_Mary_of_the_Assumption_Parish_%28Springboro%2C_Ohio%29_-_stained-glass%2C_Adoration_by_the_Shepherds_detail_2.jpg/960px-Saint_Mary_of_the_Assumption_Parish_%28Springboro%2C_Ohio%29_-_stained-glass%2C_Adoration_by_the_Shepherds_detail_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+![Baby wild alpine ibex at Creux du Van with snow](https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/021_Wild_Baby_Alpine_Ibex_Creux_du_Van_Photo_by_Giles_Laurent.jpg/960px-021_Wild_Baby_Alpine_Ibex_Creux_du_Van_Photo_by_Giles_Laurent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-*The studio of F.X. Zettler created this stained-glass window depicting the Adoration of the Shepherds. It is installed in a Springboro, Ohio church building. Today is Christmas.* — Nheyob. [Source](https://commons.wikimedia.org/wiki/File:Saint_Mary_of_the_Assumption_Parish_(Springboro,_Ohio)_-_stained-glass,_Adoration_by_the_Shepherds_detail_2.jpg) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)
+*Baby wild alpine ibex at Creux du Van with snow* — Giles Laurent. [Source](https://commons.wikimedia.org/wiki/File:021_Wild_Baby_Alpine_Ibex_Creux_du_Van_Photo_by_Giles_Laurent.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
 
 ### Word
-**tenacious** — *adjective*
+**pragmatic** — *adjective*
 
-Tending to keep a firm hold of something; persistent.
+Dealing with problems in a practical way.
 
-The tenacious researcher checked each source twice.
+A pragmatic plan focused on the smallest useful next step.
 
 ### Quote
-> To thine own self be true.
+> I have measured out my life with coffee spoons.
 
-— William Shakespeare, *Hamlet, Act 1, Scene 3*
+— T. S. Eliot, *The Love Song of J. Alfred Prufrock*
 
 ### On This Day
-A Russian Defence Ministry Tupolev Tu-154 carrying members of the Alexandrov Ensemble crashes into the Black Sea shortly after takeoff, killing all 92 people on board.
+Battles of Pultusk and Golymin: Russian forces hold French forces under Napoleon.
 
-[Source](https://en.wikipedia.org/wiki/Ministry_of_Defence_(Russia))
+[Source](https://en.wikipedia.org/wiki/Battle_of_Pu%C5%82tusk_(1806))
 
 ### Born Today
-**Ghislaine Maxwell** (1961) — British socialite and child sex trafficker (born 1961)
+**Daniel Schmid** (1941) — Swiss film director and screenwriter (1941–2006)
 
-[Source](https://en.wikipedia.org/wiki/Ghislaine_Maxwell)
+[Source](https://en.wikipedia.org/wiki/Daniel_Schmid)
 
 ### Pop Culture
-World War I: A series of unofficial truces occur across the Western Front to celebrate Christmas.
+World premiere of Sibelius's tone poem Tapiola.
 
-[Source](https://en.wikipedia.org/wiki/World_War_I)
+[Source](https://en.wikipedia.org/wiki/Jean_Sibelius)
 
 ### Miscellaneous
-**animals:** Octopuses have three hearts.
+**science:** Light from the Sun reaches Earth in about eight minutes and twenty seconds.
 
 <!-- DAILY_CONTENT_END -->
 

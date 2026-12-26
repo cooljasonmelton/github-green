@@ -2,37 +2,37 @@
   "sections": {
     "history": {
       "status": "live",
-      "year": 2016,
-      "text": "A Russian Defence Ministry Tupolev Tu-154 carrying members of the Alexandrov Ensemble crashes into the Black Sea shortly after takeoff, killing all 92 people on board.",
-      "title": "Ministry of Defence (Russia)",
-      "description": "Government ministry of Russia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Ministry_of_Defence_(Russia)"
+      "year": 1806,
+      "text": "Battles of Pultusk and Golymin: Russian forces hold French forces under Napoleon.",
+      "title": "Battle of Pułtusk (1806)",
+      "description": "1806 Battle during the War of the Fourth Coalition",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Battle_of_Pu%C5%82tusk_(1806)"
     },
     "birthday": {
       "status": "live",
-      "name": "Ghislaine Maxwell",
-      "birthYear": 1961,
-      "knownFor": "British socialite and child sex trafficker (born 1961)",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Ghislaine_Maxwell"
+      "name": "Daniel Schmid",
+      "birthYear": 1941,
+      "knownFor": "Swiss film director and screenwriter (1941–2006)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Daniel_Schmid"
     },
     "photo": {
       "status": "live",
-      "title": "File:Saint Mary of the Assumption Parish (Springboro, Ohio) - stained-glass, Adoration by the Shepherds detail 2.jpg",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Saint_Mary_of_the_Assumption_Parish_%28Springboro%2C_Ohio%29_-_stained-glass%2C_Adoration_by_the_Shepherds_detail_2.jpg/960px-Saint_Mary_of_the_Assumption_Parish_%28Springboro%2C_Ohio%29_-_stained-glass%2C_Adoration_by_the_Shepherds_detail_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "caption": "The studio of F.X. Zettler created this stained-glass window depicting the Adoration of the Shepherds. It is installed in a Springboro, Ohio church building. Today is Christmas.",
-      "creator": "Nheyob",
-      "credit": "Own work",
-      "license": "CC BY 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saint_Mary_of_the_Assumption_Parish_(Springboro,_Ohio)_-_stained-glass,_Adoration_by_the_Shepherds_detail_2.jpg"
+      "title": "File:021 Wild Baby Alpine Ibex Creux du Van Photo by Giles Laurent.jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/021_Wild_Baby_Alpine_Ibex_Creux_du_Van_Photo_by_Giles_Laurent.jpg/960px-021_Wild_Baby_Alpine_Ibex_Creux_du_Van_Photo_by_Giles_Laurent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Baby wild alpine ibex at Creux du Van with snow",
+      "creator": "Giles Laurent",
+      "credit": "Own work, from gileslaurent.com",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:021_Wild_Baby_Alpine_Ibex_Creux_du_Van_Photo_by_Giles_Laurent.jpg"
     },
     "culture": {
       "status": "live",
-      "year": 1914,
-      "text": "World War I: A series of unofficial truces occur across the Western Front to celebrate Christmas.",
-      "title": "World War I",
-      "description": "Global conflict from 1914 to 1918",
-      "sourceUrl": "https://en.wikipedia.org/wiki/World_War_I"
+      "year": 1926,
+      "text": "World premiere of Sibelius's tone poem Tapiola.",
+      "title": "Jean Sibelius",
+      "description": "Finnish composer (1865–1957)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Jean_Sibelius"
     }
   }
 }
