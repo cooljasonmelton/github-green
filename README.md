@@ -13,42 +13,42 @@ See [automation and content-health notes](#automation-and-content-health-notes) 
 
 <!-- DAILY_CONTENT_START -->
 
-## Today — 2026-12-26
+## Today — 2026-12-27
 
 ### Photo
-![Baby wild alpine ibex at Creux du Van with snow](https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/021_Wild_Baby_Alpine_Ibex_Creux_du_Van_Photo_by_Giles_Laurent.jpg/960px-021_Wild_Baby_Alpine_Ibex_Creux_du_Van_Photo_by_Giles_Laurent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+![Breil-Brigels. Lag da Breil. Reservoir with low water level.](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Breil-Brigels._%28actm%29_02.jpg/960px-Breil-Brigels._%28actm%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-*Baby wild alpine ibex at Creux du Van with snow* — Giles Laurent. [Source](https://commons.wikimedia.org/wiki/File:021_Wild_Baby_Alpine_Ibex_Creux_du_Van_Photo_by_Giles_Laurent.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+*Breil-Brigels. Lag da Breil. Reservoir with low water level.* — Agnes Monkelbaan. [Source](https://commons.wikimedia.org/wiki/File:Breil-Brigels._(actm)_02.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
 
 ### Word
-**pragmatic** — *adjective*
+**serendipity** — *noun*
 
-Dealing with problems in a practical way.
+The occurrence of a fortunate discovery by chance.
 
-A pragmatic plan focused on the smallest useful next step.
+Finding the note in the old book was pure serendipity.
 
 ### Quote
-> I have measured out my life with coffee spoons.
+> Hope is the thing with feathers.
 
-— T. S. Eliot, *The Love Song of J. Alfred Prufrock*
+— Emily Dickinson, *"Hope" is the thing with feathers*
 
 ### On This Day
-Battles of Pultusk and Golymin: Russian forces hold French forces under Napoleon.
+Iranian election protests: On the Day of Ashura in Tehran, Iran, government security forces fire upon demonstrators.
 
-[Source](https://en.wikipedia.org/wiki/Battle_of_Pu%C5%82tusk_(1806))
+[Source](https://en.wikipedia.org/wiki/2009_Iranian_presidential_election_protests)
 
 ### Born Today
-**Daniel Schmid** (1941) — Swiss film director and screenwriter (1941–2006)
+**Nityanand Swami (politician)** (1927) — 1st Chief Minister of Uttaranchal
 
-[Source](https://en.wikipedia.org/wiki/Daniel_Schmid)
+[Source](https://en.wikipedia.org/wiki/Nityanand_Swami_(politician))
 
 ### Pop Culture
-World premiere of Sibelius's tone poem Tapiola.
+Radio City Music Hall, "Showplace of the Nation", opens in New York City.
 
-[Source](https://en.wikipedia.org/wiki/Jean_Sibelius)
+[Source](https://en.wikipedia.org/wiki/Radio_City_Music_Hall)
 
 ### Miscellaneous
-**science:** Light from the Sun reaches Earth in about eight minutes and twenty seconds.
+**geography:** Africa is the only continent that extends into all four hemispheres.
 
 <!-- DAILY_CONTENT_END -->
 
