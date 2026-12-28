@@ -2,37 +2,37 @@
   "sections": {
     "history": {
       "status": "live",
-      "year": 2009,
-      "text": "Iranian election protests: On the Day of Ashura in Tehran, Iran, government security forces fire upon demonstrators.",
-      "title": "2009 Iranian presidential election protests",
-      "description": "Protests against Mahmoud Ahmadinejad declared",
-      "sourceUrl": "https://en.wikipedia.org/wiki/2009_Iranian_presidential_election_protests"
+      "year": 1943,
+      "text": "World War II: After eight days of brutal house-to-house fighting, the Battle of Ortona concludes with the victory of the 1st Canadian Infantry Division over the German 1st Parachute Division and the capture of the Italian town of Ortona.",
+      "title": "Urban warfare",
+      "description": "Warfare in urban areas",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Urban_warfare"
     },
     "birthday": {
       "status": "live",
-      "name": "Alexandros Rizos Rangavis",
-      "birthYear": 1809,
-      "knownFor": "Greek man of letters, poet and statesman",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Alexandros_Rizos_Rangavis"
+      "name": "John Legend",
+      "birthYear": 1978,
+      "knownFor": "American singer and songwriter (born 1978)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/John_Legend"
     },
     "photo": {
       "status": "live",
-      "title": "File:021 Wild Baby Alpine Ibex Creux du Van Photo by Giles Laurent.jpg",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/021_Wild_Baby_Alpine_Ibex_Creux_du_Van_Photo_by_Giles_Laurent.jpg/960px-021_Wild_Baby_Alpine_Ibex_Creux_du_Van_Photo_by_Giles_Laurent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "caption": "Baby wild alpine ibex at Creux du Van with snow",
-      "creator": "Giles Laurent",
-      "credit": "Own work, from gileslaurent.com",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:021_Wild_Baby_Alpine_Ibex_Creux_du_Van_Photo_by_Giles_Laurent.jpg"
+      "title": "File:SnowyOwlAmericanBlackDuck.jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/SnowyOwlAmericanBlackDuck.jpg/960px-SnowyOwlAmericanBlackDuck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "A Snowy Owl carries its kill, an American Black Duck, in \"the pool\" in Biddeford Pool, ME.",
+      "creator": "Chuck Homler d/b/a Focus On Wildlife",
+      "credit": "Own work Focus On Wildlife",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SnowyOwlAmericanBlackDuck.jpg"
     },
     "culture": {
       "status": "live",
-      "year": 1932,
-      "text": "Radio City Music Hall, \"Showplace of the Nation\", opens in New York City.",
-      "title": "Radio City Music Hall",
-      "description": "Venue and theater in New York City",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Radio_City_Music_Hall"
+      "year": 1902,
+      "text": "The Syracuse Athletic Club defeat the New York Philadelphians, 5–0, in the first indoor professional football game, which was held at Madison Square Garden.",
+      "title": "Syracuse Pros",
+      "description": "Defunct American football team",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Syracuse_Pros"
     }
   }
 }

@@ -13,42 +13,42 @@ See [automation and content-health notes](#automation-and-content-health-notes) 
 
 <!-- DAILY_CONTENT_START -->
 
-## Today — 2026-12-27
+## Today — 2026-12-28
 
 ### Photo
-![Breil-Brigels. Lag da Breil. Reservoir with low water level.](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Breil-Brigels._%28actm%29_02.jpg/960px-Breil-Brigels._%28actm%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+![A Snowy Owl carries its kill, an American Black Duck, in "the pool" in Biddeford Pool, ME.](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/SnowyOwlAmericanBlackDuck.jpg/960px-SnowyOwlAmericanBlackDuck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-*Breil-Brigels. Lag da Breil. Reservoir with low water level.* — Agnes Monkelbaan. [Source](https://commons.wikimedia.org/wiki/File:Breil-Brigels._(actm)_02.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+*A Snowy Owl carries its kill, an American Black Duck, in "the pool" in Biddeford Pool, ME.* — Chuck Homler d/b/a Focus On Wildlife. [Source](https://commons.wikimedia.org/wiki/File:SnowyOwlAmericanBlackDuck.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
 
 ### Word
-**serendipity** — *noun*
+**meticulous** — *adjective*
 
-The occurrence of a fortunate discovery by chance.
+Showing great attention to detail.
 
-Finding the note in the old book was pure serendipity.
+The meticulous inventory made the handoff straightforward.
 
 ### Quote
-> Hope is the thing with feathers.
+> Not all those who wander are lost.
 
-— Emily Dickinson, *"Hope" is the thing with feathers*
+— J. R. R. Tolkien, *The Fellowship of the Ring*
 
 ### On This Day
-Iranian election protests: On the Day of Ashura in Tehran, Iran, government security forces fire upon demonstrators.
+World War II: After eight days of brutal house-to-house fighting, the Battle of Ortona concludes with the victory of the 1st Canadian Infantry Division over the German 1st Parachute Division and the capture of the Italian town of Ortona.
 
-[Source](https://en.wikipedia.org/wiki/2009_Iranian_presidential_election_protests)
+[Source](https://en.wikipedia.org/wiki/Urban_warfare)
 
 ### Born Today
-**Alexandros Rizos Rangavis** (1809) — Greek man of letters, poet and statesman
+**John Legend** (1978) — American singer and songwriter (born 1978)
 
-[Source](https://en.wikipedia.org/wiki/Alexandros_Rizos_Rangavis)
+[Source](https://en.wikipedia.org/wiki/John_Legend)
 
 ### Pop Culture
-Radio City Music Hall, "Showplace of the Nation", opens in New York City.
+The Syracuse Athletic Club defeat the New York Philadelphians, 5–0, in the first indoor professional football game, which was held at Madison Square Garden.
 
-[Source](https://en.wikipedia.org/wiki/Radio_City_Music_Hall)
+[Source](https://en.wikipedia.org/wiki/Syracuse_Pros)
 
 ### Miscellaneous
-**geography:** Africa is the only continent that extends into all four hemispheres.
+**technology:** The first computer bug was a moth found in a relay of the Harvard Mark II.
 
 <!-- DAILY_CONTENT_END -->
 
