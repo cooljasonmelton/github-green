@@ -13,42 +13,42 @@ See [automation and content-health notes](#automation-and-content-health-notes) 
 
 <!-- DAILY_CONTENT_START -->
 
-## Today — 2026-12-28
+## Today — 2026-12-29
 
 ### Photo
-![A Snowy Owl carries its kill, an American Black Duck, in "the pool" in Biddeford Pool, ME.](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/SnowyOwlAmericanBlackDuck.jpg/960px-SnowyOwlAmericanBlackDuck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+![Flower and leaves of Pallenis maritima](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Palenis_December_2021-1.jpg/960px-Palenis_December_2021-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-*A Snowy Owl carries its kill, an American Black Duck, in "the pool" in Biddeford Pool, ME.* — Chuck Homler d/b/a Focus On Wildlife. [Source](https://commons.wikimedia.org/wiki/File:SnowyOwlAmericanBlackDuck.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+*Flower and leaves of Pallenis maritima* — Alvesgaspar. [Source](https://commons.wikimedia.org/wiki/File:Palenis_December_2021-1.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
 
 ### Word
-**meticulous** — *adjective*
+**resilient** — *adjective*
 
-Showing great attention to detail.
+Able to recover quickly from difficulty or change.
 
-The meticulous inventory made the handoff straightforward.
+The resilient process continued after one input failed.
 
 ### Quote
-> Not all those who wander are lost.
+> There is no charm equal to tenderness of heart.
 
-— J. R. R. Tolkien, *The Fellowship of the Ring*
+— Jane Austen, *Emma*
 
 ### On This Day
-World War II: After eight days of brutal house-to-house fighting, the Battle of Ortona concludes with the victory of the 1st Canadian Infantry Division over the German 1st Parachute Division and the capture of the Italian town of Ortona.
+Leaders of the Khmer Rouge apologize for the Cambodian genocide that claimed over one million lives.
 
-[Source](https://en.wikipedia.org/wiki/Urban_warfare)
+[Source](https://en.wikipedia.org/wiki/Khmer_Rouge)
 
 ### Born Today
-**John Legend** (1978) — American singer and songwriter (born 1978)
+**Iliya Valov** (1961) — Bulgarian footballer (1961–2024)
 
-[Source](https://en.wikipedia.org/wiki/John_Legend)
+[Source](https://en.wikipedia.org/wiki/Iliya_Valov)
 
 ### Pop Culture
-The Syracuse Athletic Club defeat the New York Philadelphians, 5–0, in the first indoor professional football game, which was held at Madison Square Garden.
+Cecil B. DeMille starts filming Hollywood's first feature film, The Squaw Man.
 
-[Source](https://en.wikipedia.org/wiki/Syracuse_Pros)
+[Source](https://en.wikipedia.org/wiki/Cecil_B._DeMille)
 
 ### Miscellaneous
-**technology:** The first computer bug was a moth found in a relay of the Harvard Mark II.
+**art:** The Louvre began as a medieval fortress before becoming a museum.
 
 <!-- DAILY_CONTENT_END -->
 

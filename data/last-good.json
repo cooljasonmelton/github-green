@@ -2,37 +2,37 @@
   "sections": {
     "history": {
       "status": "live",
-      "year": 1943,
-      "text": "World War II: After eight days of brutal house-to-house fighting, the Battle of Ortona concludes with the victory of the 1st Canadian Infantry Division over the German 1st Parachute Division and the capture of the Italian town of Ortona.",
-      "title": "Urban warfare",
-      "description": "Warfare in urban areas",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Urban_warfare"
+      "year": 1998,
+      "text": "Leaders of the Khmer Rouge apologize for the Cambodian genocide that claimed over one million lives.",
+      "title": "Khmer Rouge",
+      "description": "Members of the Communist Party of Kampuchea",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Khmer_Rouge"
     },
     "birthday": {
       "status": "live",
-      "name": "John Legend",
-      "birthYear": 1978,
-      "knownFor": "American singer and songwriter (born 1978)",
-      "sourceUrl": "https://en.wikipedia.org/wiki/John_Legend"
+      "name": "Iliya Valov",
+      "birthYear": 1961,
+      "knownFor": "Bulgarian footballer (1961–2024)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Iliya_Valov"
     },
     "photo": {
       "status": "live",
-      "title": "File:SnowyOwlAmericanBlackDuck.jpg",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/SnowyOwlAmericanBlackDuck.jpg/960px-SnowyOwlAmericanBlackDuck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "caption": "A Snowy Owl carries its kill, an American Black Duck, in \"the pool\" in Biddeford Pool, ME.",
-      "creator": "Chuck Homler d/b/a Focus On Wildlife",
-      "credit": "Own work Focus On Wildlife",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SnowyOwlAmericanBlackDuck.jpg"
+      "title": "File:Palenis December 2021-1.jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Palenis_December_2021-1.jpg/960px-Palenis_December_2021-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Flower and leaves of Pallenis maritima",
+      "creator": "Alvesgaspar",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palenis_December_2021-1.jpg"
     },
     "culture": {
       "status": "live",
-      "year": 1902,
-      "text": "The Syracuse Athletic Club defeat the New York Philadelphians, 5–0, in the first indoor professional football game, which was held at Madison Square Garden.",
-      "title": "Syracuse Pros",
-      "description": "Defunct American football team",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Syracuse_Pros"
+      "year": 1913,
+      "text": "Cecil B. DeMille starts filming Hollywood's first feature film, The Squaw Man.",
+      "title": "Cecil B. DeMille",
+      "description": "American filmmaker and actor (1881–1959)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cecil_B._DeMille"
     }
   }
 }
