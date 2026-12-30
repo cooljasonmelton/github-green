@@ -2,37 +2,37 @@
   "sections": {
     "history": {
       "status": "live",
-      "year": 1998,
-      "text": "Leaders of the Khmer Rouge apologize for the Cambodian genocide that claimed over one million lives.",
-      "title": "Khmer Rouge",
-      "description": "Members of the Communist Party of Kampuchea",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Khmer_Rouge"
+      "year": 2006,
+      "text": "Former president of Iraq Saddam Hussein is executed.",
+      "title": "President of Iraq",
+      "description": "Head of state",
+      "sourceUrl": "https://en.wikipedia.org/wiki/President_of_Iraq"
     },
     "birthday": {
       "status": "live",
-      "name": "Iliya Valov",
-      "birthYear": 1961,
-      "knownFor": "Bulgarian footballer (1961–2024)",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Iliya_Valov"
+      "name": "Ulrik of Denmark (1578–1624)",
+      "birthYear": 1578,
+      "knownFor": "Prince-Bishop of Schwerin",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ulrik_of_Denmark_(1578%E2%80%931624)"
     },
     "photo": {
       "status": "live",
-      "title": "File:Palenis December 2021-1.jpg",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Palenis_December_2021-1.jpg/960px-Palenis_December_2021-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "caption": "Flower and leaves of Pallenis maritima",
-      "creator": "Alvesgaspar",
+      "title": "File:Vitoria - Parque de Olárizu - Niebla y cencellada -BT- 01.jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Vitoria_-_Parque_de_Ol%C3%A1rizu_-_Niebla_y_cencellada_-BT-_01.jpg/960px-Vitoria_-_Parque_de_Ol%C3%A1rizu_-_Niebla_y_cencellada_-BT-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Hoar frost on a foggy morning at Olarizu Park. Vitoria-Gasteiz, Basque Country, Spain",
+      "creator": "Basotxerri",
       "credit": "Own work",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palenis_December_2021-1.jpg"
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vitoria_-_Parque_de_Ol%C3%A1rizu_-_Niebla_y_cencellada_-BT-_01.jpg"
     },
     "culture": {
       "status": "live",
-      "year": 1913,
-      "text": "Cecil B. DeMille starts filming Hollywood's first feature film, The Squaw Man.",
-      "title": "Cecil B. DeMille",
-      "description": "American filmmaker and actor (1881–1959)",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Cecil_B._DeMille"
+      "year": 1460,
+      "text": "Wars of the Roses: A Lancastrian army defeats a Yorkist army in the Battle of Wakefield, in which the 3rd Duke of York is killed.",
+      "title": "Wars of the Roses",
+      "description": "Series of civil wars in England (1455–1487)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Wars_of_the_Roses"
     }
   }
 }

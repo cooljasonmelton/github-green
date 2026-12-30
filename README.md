@@ -13,42 +13,42 @@ See [automation and content-health notes](#automation-and-content-health-notes) 
 
 <!-- DAILY_CONTENT_START -->
 
-## Today — 2026-12-29
+## Today — 2026-12-30
 
 ### Photo
-![Flower and leaves of Pallenis maritima](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Palenis_December_2021-1.jpg/960px-Palenis_December_2021-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+![Hoar frost on a foggy morning at Olarizu Park. Vitoria-Gasteiz, Basque Country, Spain](https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Vitoria_-_Parque_de_Ol%C3%A1rizu_-_Niebla_y_cencellada_-BT-_01.jpg/960px-Vitoria_-_Parque_de_Ol%C3%A1rizu_-_Niebla_y_cencellada_-BT-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-*Flower and leaves of Pallenis maritima* — Alvesgaspar. [Source](https://commons.wikimedia.org/wiki/File:Palenis_December_2021-1.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+*Hoar frost on a foggy morning at Olarizu Park. Vitoria-Gasteiz, Basque Country, Spain* — Basotxerri. [Source](https://commons.wikimedia.org/wiki/File:Vitoria_-_Parque_de_Ol%C3%A1rizu_-_Niebla_y_cencellada_-BT-_01.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
 
 ### Word
-**resilient** — *adjective*
+**curious** — *adjective*
 
-Able to recover quickly from difficulty or change.
+Eager to know or learn something.
 
-The resilient process continued after one input failed.
+A curious question often reveals the useful edge case.
 
 ### Quote
-> There is no charm equal to tenderness of heart.
+> All that we see or seem is but a dream within a dream.
 
-— Jane Austen, *Emma*
+— Edgar Allan Poe, *A Dream Within a Dream*
 
 ### On This Day
-Leaders of the Khmer Rouge apologize for the Cambodian genocide that claimed over one million lives.
+Former president of Iraq Saddam Hussein is executed.
 
-[Source](https://en.wikipedia.org/wiki/Khmer_Rouge)
+[Source](https://en.wikipedia.org/wiki/President_of_Iraq)
 
 ### Born Today
-**Iliya Valov** (1961) — Bulgarian footballer (1961–2024)
+**Ulrik of Denmark (1578–1624)** (1578) — Prince-Bishop of Schwerin
 
-[Source](https://en.wikipedia.org/wiki/Iliya_Valov)
+[Source](https://en.wikipedia.org/wiki/Ulrik_of_Denmark_(1578%E2%80%931624))
 
 ### Pop Culture
-Cecil B. DeMille starts filming Hollywood's first feature film, The Squaw Man.
+Wars of the Roses: A Lancastrian army defeats a Yorkist army in the Battle of Wakefield, in which the 3rd Duke of York is killed.
 
-[Source](https://en.wikipedia.org/wiki/Cecil_B._DeMille)
+[Source](https://en.wikipedia.org/wiki/Wars_of_the_Roses)
 
 ### Miscellaneous
-**art:** The Louvre began as a medieval fortress before becoming a museum.
+**literature:** The Gutenberg Bible was printed in Mainz around 1455.
 
 <!-- DAILY_CONTENT_END -->
 
