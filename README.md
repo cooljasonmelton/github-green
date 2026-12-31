@@ -13,42 +13,42 @@ See [automation and content-health notes](#automation-and-content-health-notes) 
 
 <!-- DAILY_CONTENT_START -->
 
-## Today — 2026-12-30
+## Today — 2026-12-31
 
 ### Photo
-![Hoar frost on a foggy morning at Olarizu Park. Vitoria-Gasteiz, Basque Country, Spain](https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Vitoria_-_Parque_de_Ol%C3%A1rizu_-_Niebla_y_cencellada_-BT-_01.jpg/960px-Vitoria_-_Parque_de_Ol%C3%A1rizu_-_Niebla_y_cencellada_-BT-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+![Photo of a snowflake. The imaging uses microscope and focus stacking.](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Snowflake_%28lumehelves%29.jpg/960px-Snowflake_%28lumehelves%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-*Hoar frost on a foggy morning at Olarizu Park. Vitoria-Gasteiz, Basque Country, Spain* — Basotxerri. [Source](https://commons.wikimedia.org/wiki/File:Vitoria_-_Parque_de_Ol%C3%A1rizu_-_Niebla_y_cencellada_-BT-_01.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+*Photo of a snowflake. The imaging uses microscope and focus stacking.* — Janek Lass. [Source](https://commons.wikimedia.org/wiki/File:Snowflake_(lumehelves).jpg) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)
 
 ### Word
-**curious** — *adjective*
+**lucid** — *adjective*
 
-Eager to know or learn something.
+Expressed clearly and easy to understand.
 
-A curious question often reveals the useful edge case.
+Her lucid explanation made the new process less intimidating.
 
 ### Quote
-> All that we see or seem is but a dream within a dream.
+> The unexamined life is not worth living.
 
-— Edgar Allan Poe, *A Dream Within a Dream*
+— Socrates, *Plato, Apology*
 
 ### On This Day
-Former president of Iraq Saddam Hussein is executed.
+President Harry S. Truman officially proclaims the end of hostilities in World War II.
 
-[Source](https://en.wikipedia.org/wiki/President_of_Iraq)
+[Source](https://en.wikipedia.org/wiki/Harry_S._Truman)
 
 ### Born Today
-**Ulrik of Denmark (1578–1624)** (1578) — Prince-Bishop of Schwerin
+**Nigel Rudd** (1946) — British businessman (born 1946)
 
-[Source](https://en.wikipedia.org/wiki/Ulrik_of_Denmark_(1578%E2%80%931624))
+[Source](https://en.wikipedia.org/wiki/Nigel_Rudd)
 
 ### Pop Culture
-Wars of the Roses: A Lancastrian army defeats a Yorkist army in the Battle of Wakefield, in which the 3rd Duke of York is killed.
+The Romanian Television network begins its first broadcast in Bucharest.
 
-[Source](https://en.wikipedia.org/wiki/Wars_of_the_Roses)
+[Source](https://en.wikipedia.org/wiki/TVR_(TV_network))
 
 ### Miscellaneous
-**literature:** The Gutenberg Bible was printed in Mainz around 1455.
+**space:** A day on Venus lasts longer than a Venusian year.
 
 <!-- DAILY_CONTENT_END -->
 

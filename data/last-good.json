@@ -2,37 +2,37 @@
   "sections": {
     "history": {
       "status": "live",
-      "year": 2006,
-      "text": "Former president of Iraq Saddam Hussein is executed.",
-      "title": "President of Iraq",
-      "description": "Head of state",
-      "sourceUrl": "https://en.wikipedia.org/wiki/President_of_Iraq"
+      "year": 1946,
+      "text": "President Harry S. Truman officially proclaims the end of hostilities in World War II.",
+      "title": "Harry S. Truman",
+      "description": "President of the United States from 1945 to 1953",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Harry_S._Truman"
     },
     "birthday": {
       "status": "live",
-      "name": "Ulrik of Denmark (1578–1624)",
-      "birthYear": 1578,
-      "knownFor": "Prince-Bishop of Schwerin",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Ulrik_of_Denmark_(1578%E2%80%931624)"
+      "name": "Nigel Rudd",
+      "birthYear": 1946,
+      "knownFor": "British businessman (born 1946)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nigel_Rudd"
     },
     "photo": {
       "status": "live",
-      "title": "File:Vitoria - Parque de Olárizu - Niebla y cencellada -BT- 01.jpg",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Vitoria_-_Parque_de_Ol%C3%A1rizu_-_Niebla_y_cencellada_-BT-_01.jpg/960px-Vitoria_-_Parque_de_Ol%C3%A1rizu_-_Niebla_y_cencellada_-BT-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "caption": "Hoar frost on a foggy morning at Olarizu Park. Vitoria-Gasteiz, Basque Country, Spain",
-      "creator": "Basotxerri",
+      "title": "File:Snowflake (lumehelves).jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Snowflake_%28lumehelves%29.jpg/960px-Snowflake_%28lumehelves%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Photo of a snowflake. The imaging uses microscope and focus stacking.",
+      "creator": "Janek Lass",
       "credit": "Own work",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vitoria_-_Parque_de_Ol%C3%A1rizu_-_Niebla_y_cencellada_-BT-_01.jpg"
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Snowflake_(lumehelves).jpg"
     },
     "culture": {
       "status": "live",
-      "year": 1460,
-      "text": "Wars of the Roses: A Lancastrian army defeats a Yorkist army in the Battle of Wakefield, in which the 3rd Duke of York is killed.",
-      "title": "Wars of the Roses",
-      "description": "Series of civil wars in England (1455–1487)",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Wars_of_the_Roses"
+      "year": 1956,
+      "text": "The Romanian Television network begins its first broadcast in Bucharest.",
+      "title": "TVR (TV network)",
+      "description": "Public television broadcaster in Romania",
+      "sourceUrl": "https://en.wikipedia.org/wiki/TVR_(TV_network)"
     }
   }
 }
