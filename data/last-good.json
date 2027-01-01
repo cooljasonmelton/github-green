@@ -2,37 +2,37 @@
   "sections": {
     "history": {
       "status": "live",
-      "year": 1946,
-      "text": "President Harry S. Truman officially proclaims the end of hostilities in World War II.",
-      "title": "Harry S. Truman",
-      "description": "President of the United States from 1945 to 1953",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Harry_S._Truman"
+      "year": 1781,
+      "text": "American Revolutionary War: One thousand five hundred soldiers of the 6th Pennsylvania Regiment under General Anthony Wayne's command rebel against the Continental Army's winter camp in Morristown, New Jersey in the Pennsylvania Line Mutiny of 1781.",
+      "title": "6th Pennsylvania Regiment",
+      "description": "Infantry unit of the Continental Army during the American Revolutionary War",
+      "sourceUrl": "https://en.wikipedia.org/wiki/6th_Pennsylvania_Regiment"
     },
     "birthday": {
       "status": "live",
-      "name": "Nigel Rudd",
-      "birthYear": 1946,
-      "knownFor": "British businessman (born 1946)",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Nigel_Rudd"
+      "name": "Zafarullah Khan Jamali",
+      "birthYear": 1944,
+      "knownFor": "Prime Minister of Pakistan from 2002 to 2004",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Zafarullah_Khan_Jamali"
     },
     "photo": {
       "status": "live",
-      "title": "File:Snowflake (lumehelves).jpg",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Snowflake_%28lumehelves%29.jpg/960px-Snowflake_%28lumehelves%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "caption": "Photo of a snowflake. The imaging uses microscope and focus stacking.",
-      "creator": "Janek Lass",
+      "title": "File:Porto Covo January 2014-10a.jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Porto_Covo_January_2014-10a.jpg/960px-Porto_Covo_January_2014-10a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Surf and foam in a stormy sea at Porto Covo, Portugal",
+      "creator": "Alvesgaspar",
       "credit": "Own work",
-      "license": "CC BY 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Snowflake_(lumehelves).jpg"
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Porto_Covo_January_2014-10a.jpg"
     },
     "culture": {
       "status": "live",
-      "year": 1956,
-      "text": "The Romanian Television network begins its first broadcast in Bucharest.",
-      "title": "TVR (TV network)",
-      "description": "Public television broadcaster in Romania",
-      "sourceUrl": "https://en.wikipedia.org/wiki/TVR_(TV_network)"
+      "year": 1902,
+      "text": "The first American college football bowl game, the Rose Bowl between Michigan and Stanford, is held in Pasadena, California.",
+      "title": "Bowl game",
+      "description": "Category of football games in North America",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Bowl_game"
     }
   }
 }

@@ -13,42 +13,42 @@ See [automation and content-health notes](#automation-and-content-health-notes) 
 
 <!-- DAILY_CONTENT_START -->
 
-## Today — 2026-12-31
+## Today — 2027-01-01
 
 ### Photo
-![Photo of a snowflake. The imaging uses microscope and focus stacking.](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Snowflake_%28lumehelves%29.jpg/960px-Snowflake_%28lumehelves%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+![Surf and foam in a stormy sea at Porto Covo, Portugal](https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Porto_Covo_January_2014-10a.jpg/960px-Porto_Covo_January_2014-10a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-*Photo of a snowflake. The imaging uses microscope and focus stacking.* — Janek Lass. [Source](https://commons.wikimedia.org/wiki/File:Snowflake_(lumehelves).jpg) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)
+*Surf and foam in a stormy sea at Porto Covo, Portugal* — Alvesgaspar. [Source](https://commons.wikimedia.org/wiki/File:Porto_Covo_January_2014-10a.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
 
 ### Word
-**lucid** — *adjective*
+**tenacious** — *adjective*
 
-Expressed clearly and easy to understand.
+Tending to keep a firm hold of something; persistent.
 
-Her lucid explanation made the new process less intimidating.
+The tenacious researcher checked each source twice.
 
 ### Quote
-> The unexamined life is not worth living.
+> To thine own self be true.
 
-— Socrates, *Plato, Apology*
+— William Shakespeare, *Hamlet, Act 1, Scene 3*
 
 ### On This Day
-President Harry S. Truman officially proclaims the end of hostilities in World War II.
+American Revolutionary War: One thousand five hundred soldiers of the 6th Pennsylvania Regiment under General Anthony Wayne's command rebel against the Continental Army's winter camp in Morristown, New Jersey in the Pennsylvania Line Mutiny of 1781.
 
-[Source](https://en.wikipedia.org/wiki/Harry_S._Truman)
+[Source](https://en.wikipedia.org/wiki/6th_Pennsylvania_Regiment)
 
 ### Born Today
-**Nigel Rudd** (1946) — British businessman (born 1946)
+**Zafarullah Khan Jamali** (1944) — Prime Minister of Pakistan from 2002 to 2004
 
-[Source](https://en.wikipedia.org/wiki/Nigel_Rudd)
+[Source](https://en.wikipedia.org/wiki/Zafarullah_Khan_Jamali)
 
 ### Pop Culture
-The Romanian Television network begins its first broadcast in Bucharest.
+The first American college football bowl game, the Rose Bowl between Michigan and Stanford, is held in Pasadena, California.
 
-[Source](https://en.wikipedia.org/wiki/TVR_(TV_network))
+[Source](https://en.wikipedia.org/wiki/Bowl_game)
 
 ### Miscellaneous
-**space:** A day on Venus lasts longer than a Venusian year.
+**animals:** Octopuses have three hearts.
 
 <!-- DAILY_CONTENT_END -->
 
